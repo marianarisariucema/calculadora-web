@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T21:10:26+00:00",
+ "generado": "2026-12-03T22:05:20+00:00",
  "fuentes": {
   "precios": "BYMA - API Market Data End of Day",
   "instrumentos": "BYMA - API Market Data Instruments",
@@ -167,10 +167,50 @@
  },
  "precios": {
   "T0": {
+   "S26F7": {
+    "px": 101.942,
+    "origen": "cierre",
+    "operaciones": 373
+   },
+   "S29E7": {
+    "px": 107.35,
+    "origen": "cierre",
+    "operaciones": 703
+   },
+   "D2E7X": {
+    "px": 160300.0,
+    "origen": "cierre",
+    "operaciones": 8
+   },
+   "MY7X": {
+    "px": 101.016,
+    "origen": "cierre",
+    "operaciones": 7
+   },
+   "MA7X": {
+    "px": 101.296,
+    "origen": "cierre",
+    "operaciones": 6
+   },
+   "XE7X": {
+    "px": 106.75,
+    "origen": "cierre",
+    "operaciones": 2
+   },
    "SL7X": {
     "px": 100.75,
     "origen": "cierre",
     "operaciones": 4
+   },
+   "D29E7": {
+    "px": 160140.0,
+    "origen": "cierre",
+    "operaciones": 19
+   },
+   "DE7X": {
+    "px": 160150.0,
+    "origen": "cierre",
+    "operaciones": 6
    },
    "M10Y7": {
     "px": 100.4,
@@ -187,138 +227,58 @@
     "origen": "cierre",
     "operaciones": 3
    },
-   "S29E7": {
-    "px": 107.35,
+   "D15E7": {
+    "px": 160400.0,
     "origen": "cierre",
-    "operaciones": 703
+    "operaciones": 66
    },
    "S16F7": {
     "px": 100.21,
     "origen": "cierre",
     "operaciones": 366
    },
-   "S16L7": {
-    "px": 100.582,
-    "origen": "cierre",
-    "operaciones": 105
-   },
-   "MA7X": {
-    "px": 101.296,
-    "origen": "cierre",
-    "operaciones": 6
-   },
-   "S26F7": {
-    "px": 101.942,
-    "origen": "cierre",
-    "operaciones": 373
-   },
-   "D12M7": {
-    "px": 160300.0,
-    "origen": "cierre",
-    "operaciones": 2
-   },
-   "D2E7X": {
-    "px": 160300.0,
-    "origen": "cierre",
-    "operaciones": 8
-   },
-   "MY7X": {
-    "px": 101.016,
-    "origen": "cierre",
-    "operaciones": 7
-   },
-   "XE7X": {
-    "px": 106.75,
-    "origen": "cierre",
-    "operaciones": 2
-   },
    "S2F7X": {
     "px": 99.9717763,
     "origen": "cierre",
     "operaciones": 14
-   },
-   "D29E7": {
-    "px": 160140.0,
-    "origen": "cierre",
-    "operaciones": 19
-   },
-   "X29E7": {
-    "px": 106.789,
-    "origen": "cierre",
-    "operaciones": 25
-   },
-   "DE7X": {
-    "px": 160150.0,
-    "origen": "cierre",
-    "operaciones": 6
-   },
-   "DM7X": {
-    "px": 160294.8379567,
-    "origen": "cierre",
-    "operaciones": 5
-   },
-   "D10Y7": {
-    "px": 160000.0,
-    "origen": "cierre",
-    "operaciones": 0
    },
    "SF7X": {
     "px": 102.21,
     "origen": "cierre",
     "operaciones": 7
    },
-   "D15E7": {
-    "px": 160400.0,
+   "X29E7": {
+    "px": 106.789,
     "origen": "cierre",
-    "operaciones": 66
+    "operaciones": 25
+   },
+   "D10Y7": {
+    "px": 160000.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "DM7X": {
+    "px": 160294.8379567,
+    "origen": "cierre",
+    "operaciones": 5
    },
    "D31M7": {
     "px": 160820.0,
     "origen": "cierre",
     "operaciones": 128
    },
-   "BUE7X": {
-    "px": 100.0,
+   "S16L7": {
+    "px": 100.582,
     "origen": "cierre",
-    "operaciones": 0
+    "operaciones": 105
    },
-   "BBA27": {
-    "px": 109.386,
+   "D12M7": {
+    "px": 160300.0,
     "origen": "cierre",
-    "operaciones": 0
-   },
-   "BRA27": {
-    "px": 85.1752,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "BBA7X": {
-    "px": 109.778,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "BUE27": {
-    "px": 102.5,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "BAS7X": {
-    "px": 104.72,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "BGS27": {
-    "px": 105.5,
-    "origen": "cierre",
-    "operaciones": 1
+    "operaciones": 2
    },
    "BBD26": {
     "px": 104.26,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "LBD6X": {
-    "px": 98.1369901,
     "origen": "cierre",
     "operaciones": 0
    },
@@ -327,17 +287,22 @@
     "origen": "cierre",
     "operaciones": 0
    },
-   "BUM7X": {
-    "px": 102.0,
+   "BGS27": {
+    "px": 105.5,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "BBA27": {
+    "px": 109.386,
     "origen": "cierre",
     "operaciones": 0
    },
-   "BL2D6": {
-    "px": 105.36,
+   "BBA7X": {
+    "px": 109.778,
     "origen": "cierre",
     "operaciones": 0
    },
-   "BUF7X": {
+   "BUE7X": {
     "px": 100.0,
     "origen": "cierre",
     "operaciones": 0
@@ -347,8 +312,38 @@
     "origen": "cierre",
     "operaciones": 0
    },
-   "COD7X": {
-    "px": 145.72,
+   "LBD6X": {
+    "px": 98.1369901,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BAS7X": {
+    "px": 104.72,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BRA27": {
+    "px": 85.1752,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BL2D6": {
+    "px": 105.36,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BUM7X": {
+    "px": 102.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BUF7X": {
+    "px": 100.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BUE27": {
+    "px": 102.5,
     "origen": "cierre",
     "operaciones": 0
    },
@@ -356,51 +351,6 @@
     "px": 426.8,
     "origen": "cierre",
     "operaciones": 59
-   },
-   "CUAP": {
-    "px": 37480.0,
-    "origen": "cierre",
-    "operaciones": 43
-   },
-   "TXO7X": {
-    "px": 103.278,
-    "origen": "cierre",
-    "operaciones": 2
-   },
-   "GD29": {
-    "px": 86250.0,
-    "origen": "cierre",
-    "operaciones": 211
-   },
-   "TZXD7": {
-    "px": 293.8,
-    "origen": "cierre",
-    "operaciones": 29
-   },
-   "ERF25": {
-    "px": 64590.0,
-    "origen": "cierre",
-    "operaciones": 1
-   },
-   "TXM8X": {
-    "px": 106.024,
-    "origen": "cierre",
-    "operaciones": 2
-   },
-   "TVPA": {
-    "px": 2163.5,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TVPPX": {
-    "px": 10.905,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "GE29": {
-    "px": 0.01,
-    "origen": "cierre",
-    "operaciones": 0
    },
    "TZX8X": {
     "px": 364.924,
@@ -422,205 +372,40 @@
     "origen": "cierre",
     "operaciones": 0
    },
-   "TE7X": {
-    "px": 156.956,
-    "origen": "cierre",
-    "operaciones": 5
-   },
    "TMG7X": {
     "px": 124.088,
     "origen": "cierre",
     "operaciones": 4
-   },
-   "TXY7X": {
-    "px": 127.666,
-    "origen": "cierre",
-    "operaciones": 2
-   },
-   "GD35": {
-    "px": 109250.0,
-    "origen": "cierre",
-    "operaciones": 778
-   },
-   "TVPY": {
-    "px": 9200.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "BPB7X": {
-    "px": 172922.4,
-    "origen": "cierre",
-    "operaciones": 1
-   },
-   "TTD6X": {
-    "px": 179.563,
-    "origen": "cierre",
-    "operaciones": 4
-   },
-   "NDT11": {
-    "px": 0.01,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "AL41X": {
-    "px": 96721.163,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "PMM7X": {
-    "px": 263.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "SA24D": {
-    "px": 43030.0,
-    "origen": "cierre",
-    "operaciones": 1
-   },
-   "AO27X": {
-    "px": 170465.0,
-    "origen": "cierre",
-    "operaciones": 3
-   },
-   "PMM29": {
-    "px": 64000.0,
-    "origen": "cierre",
-    "operaciones": 20
-   },
-   "TXD8X": {
-    "px": 96.369,
-    "origen": "cierre",
-    "operaciones": 4
-   },
-   "TXD6X": {
-    "px": 321.5,
-    "origen": "cierre",
-    "operaciones": 27
-   },
-   "TX28X": {
-    "px": 1426.61,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "PUA36": {
-    "px": 163000.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "GD41": {
-    "px": 102630.0,
-    "origen": "cierre",
-    "operaciones": 311
-   },
-   "TXMJ0": {
-    "px": 86.34,
-    "origen": "cierre",
-    "operaciones": 15
-   },
-   "TY27P": {
-    "px": 0.01,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "PMA8X": {
-    "px": 115.9,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "PM29X": {
-    "px": 79035.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "AE38X": {
-    "px": 108624.0,
-    "origen": "cierre",
-    "operaciones": 2
-   },
-   "AL29X": {
-    "px": 84398.622,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "CO24D": {
-    "px": 0.01,
-    "origen": "cierre",
-    "operaciones": 0
    },
    "AL29": {
     "px": 84500.0,
     "origen": "cierre",
     "operaciones": 413
    },
-   "TXM7X": {
-    "px": 239.463,
-    "origen": "cierre",
-    "operaciones": 3
-   },
-   "BPOB8": {
-    "px": 132100.0,
-    "origen": "cierre",
-    "operaciones": 85
-   },
    "BDC28": {
     "px": 100.0,
     "origen": "cierre",
     "operaciones": 1
-   },
-   "BPOA7": {
-    "px": 171500.0,
-    "origen": "cierre",
-    "operaciones": 7
    },
    "BB37D": {
     "px": 105050.0,
     "origen": "cierre",
     "operaciones": 8
    },
-   "TY7X": {
-    "px": 133.5761,
-    "origen": "cierre",
-    "operaciones": 6
-   },
    "TVPAX": {
     "px": 184.275,
     "origen": "cierre",
     "operaciones": 0
-   },
-   "BDC36": {
-    "px": 157640.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TVPP": {
-    "px": 6.9,
-    "origen": "cierre",
-    "operaciones": 1
    },
    "AN29X": {
     "px": 119927.52,
     "origen": "cierre",
     "operaciones": 0
    },
-   "PBA8X": {
-    "px": 113.4935,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "AL35": {
-    "px": 102900.0,
-    "origen": "cierre",
-    "operaciones": 687
-   },
    "TMF28": {
     "px": 114.97,
     "origen": "cierre",
     "operaciones": 4
-   },
-   "PBA28": {
-    "px": 114.9,
-    "origen": "cierre",
-    "operaciones": 0
    },
    "SJO35": {
     "px": 154500.0,
@@ -637,11 +422,6 @@
     "origen": "cierre",
     "operaciones": 0
    },
-   "S24DX": {
-    "px": 76926.97,
-    "origen": "cierre",
-    "operaciones": 0
-   },
    "TVY0": {
     "px": 7000.0,
     "origen": "cierre",
@@ -652,23 +432,8 @@
     "origen": "cierre",
     "operaciones": 0
    },
-   "TXM9X": {
-    "px": 96.044,
-    "origen": "cierre",
-    "operaciones": 3
-   },
    "PMD6X": {
     "px": 102.873,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TMVE8": {
-    "px": 149370.0,
-    "origen": "cierre",
-    "operaciones": 1089
-   },
-   "PUA6X": {
-    "px": 169592.877,
     "origen": "cierre",
     "operaciones": 0
    },
@@ -692,50 +457,180 @@
     "origen": "cierre",
     "operaciones": 0
    },
-   "TMG28": {
-    "px": 108.55,
-    "origen": "cierre",
-    "operaciones": 18
-   },
    "GD46X": {
     "px": 97704.0,
     "origen": "cierre",
     "operaciones": 0
-   },
-   "TZXA7": {
-    "px": 132.3,
-    "origen": "cierre",
-    "operaciones": 13
    },
    "TXJ9X": {
     "px": 94.909,
     "origen": "cierre",
     "operaciones": 5
    },
-   "TZXD8": {
-    "px": 89.9,
-    "origen": "cierre",
-    "operaciones": 3
-   },
-   "TZXM9": {
-    "px": 95.89,
-    "origen": "cierre",
-    "operaciones": 10
-   },
    "TXJ8X": {
     "px": 104.2279097,
     "origen": "cierre",
     "operaciones": 3
    },
-   "PARP": {
-    "px": 32000.0,
+   "AO28": {
+    "px": 132110.0,
     "origen": "cierre",
-    "operaciones": 14
+    "operaciones": 1119
    },
-   "TX28": {
-    "px": 1424.5,
+   "GD35X": {
+    "px": 109999.746,
     "origen": "cierre",
-    "operaciones": 117
+    "operaciones": 2
+   },
+   "CY27X": {
+    "px": 204.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "GD38X": {
+    "px": 115440.769,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TMG8X": {
+    "px": 108.624,
+    "origen": "cierre",
+    "operaciones": 7
+   },
+   "SFN7X": {
+    "px": 107.15,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TZXS7": {
+    "px": 114.85,
+    "origen": "cierre",
+    "operaciones": 26
+   },
+   "TMF7X": {
+    "px": 130.345,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXA7X": {
+    "px": 132.55,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TFU27": {
+    "px": 0.01,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "JUS22": {
+    "px": 0.01,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "COD7": {
+    "px": 159.4737,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TZXM7": {
+    "px": 239.9,
+    "origen": "cierre",
+    "operaciones": 60
+   },
+   "TZX7X": {
+    "px": 426.5,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TMG27": {
+    "px": 123.0,
+    "origen": "cierre",
+    "operaciones": 13
+   },
+   "TXS8X": {
+    "px": 99.904,
+    "origen": "cierre",
+    "operaciones": 4
+   },
+   "AO27": {
+    "px": 169800.0,
+    "origen": "cierre",
+    "operaciones": 1270
+   },
+   "TXS7X": {
+    "px": 115.329,
+    "origen": "cierre",
+    "operaciones": 3
+   },
+   "AL41X": {
+    "px": 96721.163,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "PMM7X": {
+    "px": 263.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "PMM29": {
+    "px": 64000.0,
+    "origen": "cierre",
+    "operaciones": 20
+   },
+   "TXD8X": {
+    "px": 96.369,
+    "origen": "cierre",
+    "operaciones": 4
+   },
+   "TXD6X": {
+    "px": 321.5,
+    "origen": "cierre",
+    "operaciones": 27
+   },
+   "GD41": {
+    "px": 102630.0,
+    "origen": "cierre",
+    "operaciones": 311
+   },
+   "PMA8X": {
+    "px": 115.9,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "AO29X": {
+    "px": 119448.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "AN29": {
+    "px": 119920.0,
+    "origen": "cierre",
+    "operaciones": 333
+   },
+   "TA7X": {
+    "px": 140.845,
+    "origen": "cierre",
+    "operaciones": 9
+   },
+   "BPC7X": {
+    "px": 172799.874,
+    "origen": "cierre",
+    "operaciones": 2
+   },
+   "COD7X": {
+    "px": 145.72,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TE7X": {
+    "px": 156.956,
+    "origen": "cierre",
+    "operaciones": 5
+   },
+   "GD35": {
+    "px": 109250.0,
+    "origen": "cierre",
+    "operaciones": 778
    },
    "AL35X": {
     "px": 105208.357,
@@ -746,11 +641,6 @@
     "px": 159930.0,
     "origen": "cierre",
     "operaciones": 11
-   },
-   "PAE0": {
-    "px": 0.01,
-    "origen": "cierre",
-    "operaciones": 0
    },
    "TXD9X": {
     "px": 89.052,
@@ -767,70 +657,25 @@
     "origen": "cierre",
     "operaciones": 4
    },
-   "TX31": {
-    "px": 1436.0,
-    "origen": "cierre",
-    "operaciones": 506
-   },
-   "BPOA8": {
-    "px": 138180.0,
-    "origen": "cierre",
-    "operaciones": 10
-   },
-   "CO32": {
-    "px": 173600.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
    "PARPX": {
     "px": 33300.0,
     "origen": "cierre",
     "operaciones": 0
-   },
-   "BPOD7": {
-    "px": 172650.0,
-    "origen": "cierre",
-    "operaciones": 254
    },
    "T15E7": {
     "px": 156.1,
     "origen": "cierre",
     "operaciones": 168
    },
-   "DIP0": {
-    "px": 47650.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TZVD8": {
-    "px": 122400.0,
-    "origen": "cierre",
-    "operaciones": 2
-   },
    "T31Y7": {
     "px": 132.0,
     "origen": "cierre",
     "operaciones": 234
    },
-   "DICP": {
-    "px": 48875.0,
-    "origen": "cierre",
-    "operaciones": 145
-   },
    "TZV7X": {
     "px": 152631.901,
     "origen": "cierre",
     "operaciones": 0
-   },
-   "TZV28": {
-    "px": 132070.0,
-    "origen": "cierre",
-    "operaciones": 11
-   },
-   "GD30": {
-    "px": 85290.0,
-    "origen": "cierre",
-    "operaciones": 1931
    },
    "C27DX": {
     "px": 25000.0,
@@ -842,145 +687,15 @@
     "origen": "cierre",
     "operaciones": 0
    },
-   "COY27": {
-    "px": 101.4199,
-    "origen": "cierre",
-    "operaciones": 0
-   },
    "CO35": {
     "px": 153000.0,
     "origen": "cierre",
     "operaciones": 0
    },
-   "TA7X": {
-    "px": 140.845,
-    "origen": "cierre",
-    "operaciones": 9
-   },
-   "BPC7X": {
-    "px": 172799.874,
-    "origen": "cierre",
-    "operaciones": 2
-   },
-   "BPA7X": {
-    "px": 160000.0,
+   "BC37D": {
+    "px": 102000.0,
     "origen": "cierre",
     "operaciones": 0
-   },
-   "BPOC7": {
-    "px": 173080.0,
-    "origen": "cierre",
-    "operaciones": 222
-   },
-   "BPOB7": {
-    "px": 172920.0,
-    "origen": "cierre",
-    "operaciones": 313
-   },
-   "BPA8X": {
-    "px": 139500.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "NDT5X": {
-    "px": 92254.937,
-    "origen": "cierre",
-    "operaciones": 9
-   },
-   "TTD26": {
-    "px": 179.251,
-    "origen": "cierre",
-    "operaciones": 70
-   },
-   "T30A7": {
-    "px": 140.77,
-    "origen": "cierre",
-    "operaciones": 250
-   },
-   "TZXO7": {
-    "px": 104.0,
-    "origen": "cierre",
-    "operaciones": 9
-   },
-   "GD29X": {
-    "px": 85055.856,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "AO29X": {
-    "px": 119448.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "BPB8X": {
-    "px": 136422.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "DICPX": {
-    "px": 48360.0,
-    "origen": "cierre",
-    "operaciones": 3
-   },
-   "AO28": {
-    "px": 132110.0,
-    "origen": "cierre",
-    "operaciones": 1119
-   },
-   "AN29": {
-    "px": 119920.0,
-    "origen": "cierre",
-    "operaciones": 333
-   },
-   "GD35X": {
-    "px": 109999.746,
-    "origen": "cierre",
-    "operaciones": 2
-   },
-   "CY27X": {
-    "px": 204.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TMF7X": {
-    "px": 130.345,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "GD38X": {
-    "px": 115440.769,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TXA7X": {
-    "px": 132.55,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TFU27": {
-    "px": 0.01,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TMG8X": {
-    "px": 108.624,
-    "origen": "cierre",
-    "operaciones": 7
-   },
-   "SFN7X": {
-    "px": 107.15,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "JUS22": {
-    "px": 0.01,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TZXS7": {
-    "px": 114.85,
-    "origen": "cierre",
-    "operaciones": 26
    },
    "TZXD6": {
     "px": 321.49,
@@ -997,15 +712,30 @@
     "origen": "cierre",
     "operaciones": 10
    },
-   "COD7": {
-    "px": 159.4737,
-    "origen": "cierre",
-    "operaciones": 0
-   },
    "CH24D": {
     "px": 34917.0949,
     "origen": "cierre",
     "operaciones": 0
+   },
+   "AO29": {
+    "px": 120480.0,
+    "origen": "cierre",
+    "operaciones": 903
+   },
+   "BPD7X": {
+    "px": 172400.0,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "TZXY7": {
+    "px": 129.4,
+    "origen": "cierre",
+    "operaciones": 12
+   },
+   "TZXO7": {
+    "px": 104.0,
+    "origen": "cierre",
+    "operaciones": 9
    },
    "TB27": {
     "px": 0.01,
@@ -1016,11 +746,6 @@
     "px": 96250.0,
     "origen": "cierre",
     "operaciones": 99
-   },
-   "BC37D": {
-    "px": 102000.0,
-    "origen": "cierre",
-    "operaciones": 0
    },
    "CUAPX": {
     "px": 35808.0,
@@ -1036,11 +761,6 @@
     "px": 129.45,
     "origen": "cierre",
     "operaciones": 68
-   },
-   "BA37E": {
-    "px": 0.01,
-    "origen": "cierre",
-    "operaciones": 0
    },
    "TXMD9": {
     "px": 89.46,
@@ -1067,11 +787,6 @@
     "origen": "cierre",
     "operaciones": 106
    },
-   "TVPE": {
-    "px": 18650.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
    "TY30X": {
     "px": 102.19,
     "origen": "cierre",
@@ -1087,11 +802,6 @@
     "origen": "cierre",
     "operaciones": 0
    },
-   "TVE8X": {
-    "px": 150000.0,
-    "origen": "cierre",
-    "operaciones": 4
-   },
    "TY30P": {
     "px": 99.6,
     "origen": "cierre",
@@ -1106,6 +816,291 @@
     "px": 0.01,
     "origen": "cierre",
     "operaciones": 0
+   },
+   "BA37E": {
+    "px": 0.01,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TVPE": {
+    "px": 18650.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TVE8X": {
+    "px": 150000.0,
+    "origen": "cierre",
+    "operaciones": 4
+   },
+   "BA7DX": {
+    "px": 98833.3333333,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "GD29": {
+    "px": 86250.0,
+    "origen": "cierre",
+    "operaciones": 211
+   },
+   "TZXD7": {
+    "px": 293.8,
+    "origen": "cierre",
+    "operaciones": 29
+   },
+   "TXM8X": {
+    "px": 106.024,
+    "origen": "cierre",
+    "operaciones": 2
+   },
+   "NDT11": {
+    "px": 0.01,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "CO24D": {
+    "px": 0.01,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXM7X": {
+    "px": 239.463,
+    "origen": "cierre",
+    "operaciones": 3
+   },
+   "BPOB8": {
+    "px": 132100.0,
+    "origen": "cierre",
+    "operaciones": 85
+   },
+   "BPOA7": {
+    "px": 171500.0,
+    "origen": "cierre",
+    "operaciones": 7
+   },
+   "TY7X": {
+    "px": 133.5761,
+    "origen": "cierre",
+    "operaciones": 6
+   },
+   "BDC36": {
+    "px": 157640.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TVPP": {
+    "px": 6.9,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "PBA8X": {
+    "px": 113.4935,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "AL35": {
+    "px": 102900.0,
+    "origen": "cierre",
+    "operaciones": 687
+   },
+   "PBA28": {
+    "px": 114.9,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "S24DX": {
+    "px": 76926.97,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXM9X": {
+    "px": 96.044,
+    "origen": "cierre",
+    "operaciones": 3
+   },
+   "TMVE8": {
+    "px": 149370.0,
+    "origen": "cierre",
+    "operaciones": 1089
+   },
+   "PUA6X": {
+    "px": 169592.877,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TMG28": {
+    "px": 108.55,
+    "origen": "cierre",
+    "operaciones": 18
+   },
+   "TZXA7": {
+    "px": 132.3,
+    "origen": "cierre",
+    "operaciones": 13
+   },
+   "TZXD8": {
+    "px": 89.9,
+    "origen": "cierre",
+    "operaciones": 3
+   },
+   "TZXM9": {
+    "px": 95.89,
+    "origen": "cierre",
+    "operaciones": 10
+   },
+   "BPA7X": {
+    "px": 160000.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BPOC7": {
+    "px": 173080.0,
+    "origen": "cierre",
+    "operaciones": 222
+   },
+   "BPOB7": {
+    "px": 172920.0,
+    "origen": "cierre",
+    "operaciones": 313
+   },
+   "BPA8X": {
+    "px": 139500.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TTD26": {
+    "px": 179.251,
+    "origen": "cierre",
+    "operaciones": 70
+   },
+   "T30A7": {
+    "px": 140.77,
+    "origen": "cierre",
+    "operaciones": 250
+   },
+   "TVPPX": {
+    "px": 10.905,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXY7X": {
+    "px": 127.666,
+    "origen": "cierre",
+    "operaciones": 2
+   },
+   "TVPY": {
+    "px": 9200.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TX28": {
+    "px": 1424.5,
+    "origen": "cierre",
+    "operaciones": 117
+   },
+   "BPB8X": {
+    "px": 136422.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "AO28X": {
+    "px": 131725.426,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TX28X": {
+    "px": 1426.61,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "PUA36": {
+    "px": 163000.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXMJ0": {
+    "px": 86.34,
+    "origen": "cierre",
+    "operaciones": 15
+   },
+   "TXO7X": {
+    "px": 103.278,
+    "origen": "cierre",
+    "operaciones": 2
+   },
+   "ERF25": {
+    "px": 64590.0,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "TVPA": {
+    "px": 2163.5,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "GE29": {
+    "px": 0.01,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "SA24D": {
+    "px": 43030.0,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "AO27X": {
+    "px": 170465.0,
+    "origen": "cierre",
+    "operaciones": 3
+   },
+   "BPB7X": {
+    "px": 172922.4,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "TTD6X": {
+    "px": 179.563,
+    "origen": "cierre",
+    "operaciones": 4
+   },
+   "PAE0": {
+    "px": 0.01,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TX31": {
+    "px": 1436.0,
+    "origen": "cierre",
+    "operaciones": 506
+   },
+   "BPOA8": {
+    "px": 138180.0,
+    "origen": "cierre",
+    "operaciones": 10
+   },
+   "CUAP": {
+    "px": 37480.0,
+    "origen": "cierre",
+    "operaciones": 43
+   },
+   "TXMJ8": {
+    "px": 103.9,
+    "origen": "cierre",
+    "operaciones": 108
+   },
+   "GD38": {
+    "px": 117640.0,
+    "origen": "cierre",
+    "operaciones": 398
+   },
+   "SJO5X": {
+    "px": 157695.768,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TZV8X": {
+    "px": 133579.75,
+    "origen": "cierre",
+    "operaciones": 4
    },
    "TXJ0X": {
     "px": 86.1219805,
@@ -1137,53 +1132,68 @@
     "origen": "cierre",
     "operaciones": 0
    },
-   "AO28X": {
-    "px": 131725.426,
+   "TY27P": {
+    "px": 0.01,
     "origen": "cierre",
     "operaciones": 0
    },
-   "TXMJ8": {
-    "px": 103.9,
-    "origen": "cierre",
-    "operaciones": 108
-   },
-   "GD38": {
-    "px": 117640.0,
-    "origen": "cierre",
-    "operaciones": 398
-   },
-   "TZXM7": {
-    "px": 239.9,
-    "origen": "cierre",
-    "operaciones": 60
-   },
-   "TZX7X": {
-    "px": 426.5,
+   "PM29X": {
+    "px": 79035.0,
     "origen": "cierre",
     "operaciones": 0
    },
-   "SJO5X": {
-    "px": 157695.768,
+   "AE38X": {
+    "px": 108624.0,
+    "origen": "cierre",
+    "operaciones": 2
+   },
+   "AL29X": {
+    "px": 84398.622,
     "origen": "cierre",
     "operaciones": 0
    },
-   "TZV8X": {
-    "px": 133579.75,
+   "PARP": {
+    "px": 32000.0,
     "origen": "cierre",
-    "operaciones": 4
+    "operaciones": 14
    },
-   "AO29": {
-    "px": 120480.0,
+   "CO32": {
+    "px": 173600.0,
     "origen": "cierre",
-    "operaciones": 903
+    "operaciones": 0
    },
-   "BPD7X": {
-    "px": 172400.0,
+   "BPOD7": {
+    "px": 172650.0,
     "origen": "cierre",
-    "operaciones": 1
+    "operaciones": 254
    },
-   "BA7DX": {
-    "px": 98833.3333333,
+   "DIP0": {
+    "px": 47650.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TZVD8": {
+    "px": 122400.0,
+    "origen": "cierre",
+    "operaciones": 2
+   },
+   "DICP": {
+    "px": 48875.0,
+    "origen": "cierre",
+    "operaciones": 145
+   },
+   "TZV28": {
+    "px": 132070.0,
+    "origen": "cierre",
+    "operaciones": 11
+   },
+   "GD30": {
+    "px": 85290.0,
+    "origen": "cierre",
+    "operaciones": 1931
+   },
+   "COY27": {
+    "px": 101.4199,
     "origen": "cierre",
     "operaciones": 0
    },
@@ -1191,16 +1201,6 @@
     "px": 179.46,
     "origen": "cierre",
     "operaciones": 0
-   },
-   "TMG27": {
-    "px": 123.0,
-    "origen": "cierre",
-    "operaciones": 13
-   },
-   "TZXY7": {
-    "px": 129.4,
-    "origen": "cierre",
-    "operaciones": 12
    },
    "AL41": {
     "px": 97640.0,
@@ -1212,25 +1212,10 @@
     "origen": "cierre",
     "operaciones": 0
    },
-   "TXS8X": {
-    "px": 99.904,
-    "origen": "cierre",
-    "operaciones": 4
-   },
    "TML7X": {
     "px": 113.891,
     "origen": "cierre",
     "operaciones": 13
-   },
-   "AO27": {
-    "px": 169800.0,
-    "origen": "cierre",
-    "operaciones": 1270
-   },
-   "TXS7X": {
-    "px": 115.329,
-    "origen": "cierre",
-    "operaciones": 3
    },
    "BA37D": {
     "px": 101900.0,
@@ -1256,58 +1241,93 @@
     "px": 113.95,
     "origen": "cierre",
     "operaciones": 18
+   },
+   "NDT5X": {
+    "px": 92254.937,
+    "origen": "cierre",
+    "operaciones": 9
+   },
+   "GD29X": {
+    "px": 85055.856,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "DICPX": {
+    "px": 48360.0,
+    "origen": "cierre",
+    "operaciones": 3
    }
   },
   "T1": {
-   "S16F7": {
-    "px": 100.25,
+   "SE7X": {
+    "px": 108.104,
     "origen": "cierre",
-    "operaciones": 711
-   },
-   "S16L7": {
-    "px": 100.6,
-    "origen": "cierre",
-    "operaciones": 293
-   },
-   "M10Y7": {
-    "px": 100.45,
-    "origen": "cierre",
-    "operaciones": 101
-   },
-   "D12M7": {
-    "px": 161200.0,
-    "origen": "cierre",
-    "operaciones": 19
-   },
-   "D29E7": {
-    "px": 160200.0,
-    "origen": "cierre",
-    "operaciones": 378
-   },
-   "S26F7": {
-    "px": 102.02,
-    "origen": "cierre",
-    "operaciones": 867
-   },
-   "D2E7X": {
-    "px": 160193.072,
-    "origen": "cierre",
-    "operaciones": 3
+    "operaciones": 6
    },
    "S2F7X": {
     "px": 100.0351769,
     "origen": "cierre",
     "operaciones": 10
    },
-   "S29E7": {
-    "px": 107.38,
+   "S16L7": {
+    "px": 100.6,
     "origen": "cierre",
-    "operaciones": 1333
+    "operaciones": 293
+   },
+   "D12M7": {
+    "px": 161200.0,
+    "origen": "cierre",
+    "operaciones": 19
    },
    "D15E7": {
     "px": 160350.0,
     "origen": "cierre",
     "operaciones": 324
+   },
+   "D31M7": {
+    "px": 160900.0,
+    "origen": "cierre",
+    "operaciones": 360
+   },
+   "M10Y7": {
+    "px": 100.45,
+    "origen": "cierre",
+    "operaciones": 101
+   },
+   "MY7X": {
+    "px": 99.918,
+    "origen": "cierre",
+    "operaciones": 5
+   },
+   "M30A7": {
+    "px": 101.05,
+    "origen": "cierre",
+    "operaciones": 184
+   },
+   "DE7X": {
+    "px": 160252.013,
+    "origen": "cierre",
+    "operaciones": 6
+   },
+   "S26F7": {
+    "px": 102.02,
+    "origen": "cierre",
+    "operaciones": 867
+   },
+   "XE7X": {
+    "px": 107.006,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "D2E7X": {
+    "px": 160193.072,
+    "origen": "cierre",
+    "operaciones": 3
+   },
+   "D10Y7": {
+    "px": 161000.0,
+    "origen": "cierre",
+    "operaciones": 3
    },
    "X29E7": {
     "px": 106.82,
@@ -1319,63 +1339,38 @@
     "origen": "cierre",
     "operaciones": 5
    },
-   "DM7X": {
-    "px": 160142.083,
-    "origen": "cierre",
-    "operaciones": 3
-   },
    "SF7X": {
     "px": 102.28,
     "origen": "cierre",
     "operaciones": 7
    },
-   "M30A7": {
-    "px": 101.05,
+   "DM7X": {
+    "px": 160142.083,
     "origen": "cierre",
-    "operaciones": 184
+    "operaciones": 3
    },
-   "MY7X": {
-    "px": 99.918,
+   "S16F7": {
+    "px": 100.25,
     "origen": "cierre",
-    "operaciones": 5
+    "operaciones": 711
    },
-   "DE7X": {
-    "px": 160252.013,
+   "D29E7": {
+    "px": 160200.0,
     "origen": "cierre",
-    "operaciones": 6
-   },
-   "SE7X": {
-    "px": 108.104,
-    "origen": "cierre",
-    "operaciones": 6
+    "operaciones": 378
    },
    "SL7X": {
     "px": 100.819,
     "origen": "cierre",
     "operaciones": 5
    },
-   "D10Y7": {
-    "px": 161000.0,
+   "S29E7": {
+    "px": 107.38,
     "origen": "cierre",
-    "operaciones": 3
+    "operaciones": 1333
    },
-   "D31M7": {
-    "px": 160900.0,
-    "origen": "cierre",
-    "operaciones": 360
-   },
-   "XE7X": {
-    "px": 107.006,
-    "origen": "cierre",
-    "operaciones": 1
-   },
-   "BU2M7": {
-    "px": 98.7696,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "BL2D6": {
-    "px": 102.322,
+   "XBM27": {
+    "px": 103.1,
     "origen": "cierre",
     "operaciones": 0
    },
@@ -1384,38 +1379,23 @@
     "origen": "cierre",
     "operaciones": 0
    },
-   "BAS7X": {
-    "px": 104.37,
+   "BUF27": {
+    "px": 100.069,
     "origen": "cierre",
     "operaciones": 0
    },
-   "BBA7X": {
-    "px": 109.835,
+   "LBD26": {
+    "px": 97.3,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "BUE7X": {
+    "px": 100.056,
     "origen": "cierre",
     "operaciones": 0
    },
-   "BAS27": {
-    "px": 106.8,
-    "origen": "cierre",
-    "operaciones": 66
-   },
-   "BLD26": {
-    "px": 108.77,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "BBA27": {
-    "px": 111.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "BBD26": {
-    "px": 107.0,
-    "origen": "cierre",
-    "operaciones": 9
-   },
-   "BRA27": {
-    "px": 85.6752,
+   "LBE27": {
+    "px": 97.0,
     "origen": "cierre",
     "operaciones": 0
    },
@@ -1429,18 +1409,38 @@
     "origen": "cierre",
     "operaciones": 0
    },
-   "BUM27": {
-    "px": 91.0642,
-    "origen": "cierre",
-    "operaciones": 0
-   },
    "LBD6X": {
     "px": 98.57,
     "origen": "cierre",
     "operaciones": 0
    },
-   "XBM27": {
-    "px": 103.1,
+   "BAS27": {
+    "px": 106.8,
+    "origen": "cierre",
+    "operaciones": 66
+   },
+   "BGS7X": {
+    "px": 105.9,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BL2D6": {
+    "px": 102.322,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BBA27": {
+    "px": 111.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BAS7X": {
+    "px": 104.37,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BUM27": {
+    "px": 91.0642,
     "origen": "cierre",
     "operaciones": 0
    },
@@ -1449,68 +1449,28 @@
     "origen": "cierre",
     "operaciones": 2
    },
-   "BUF27": {
-    "px": 100.069,
+   "BU2M7": {
+    "px": 98.7696,
     "origen": "cierre",
     "operaciones": 0
    },
-   "LBD26": {
-    "px": 97.3,
-    "origen": "cierre",
-    "operaciones": 1
-   },
-   "LBE27": {
-    "px": 97.0,
+   "BLD26": {
+    "px": 108.77,
     "origen": "cierre",
     "operaciones": 0
    },
-   "BGS7X": {
-    "px": 105.9,
+   "BBA7X": {
+    "px": 109.835,
     "origen": "cierre",
     "operaciones": 0
    },
-   "BUE7X": {
-    "px": 100.056,
+   "BBD26": {
+    "px": 107.0,
     "origen": "cierre",
-    "operaciones": 0
+    "operaciones": 9
    },
-   "NDT5X": {
-    "px": 92307.624,
-    "origen": "cierre",
-    "operaciones": 8
-   },
-   "TX31": {
-    "px": 1438.0,
-    "origen": "cierre",
-    "operaciones": 785
-   },
-   "TXD8X": {
-    "px": 96.435,
-    "origen": "cierre",
-    "operaciones": 4
-   },
-   "PAY5": {
-    "px": 0.01,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "SA24D": {
-    "px": 43710.0,
-    "origen": "cierre",
-    "operaciones": 4
-   },
-   "TZXA7": {
-    "px": 131.6,
-    "origen": "cierre",
-    "operaciones": 72
-   },
-   "AO28X": {
-    "px": 130920.426,
-    "origen": "cierre",
-    "operaciones": 4
-   },
-   "CEDI": {
-    "px": 120000.0,
+   "BRA27": {
+    "px": 85.6752,
     "origen": "cierre",
     "operaciones": 0
    },
@@ -1519,233 +1479,23 @@
     "origen": "cierre",
     "operaciones": 1
    },
-   "TVPP": {
-    "px": 6.7,
-    "origen": "cierre",
-    "operaciones": 57
-   },
-   "CH24D": {
-    "px": 29754.62,
-    "origen": "cierre",
-    "operaciones": 0
-   },
    "AN29": {
     "px": 119870.0,
     "origen": "cierre",
     "operaciones": 1198
-   },
-   "T31Y7": {
-    "px": 132.0,
-    "origen": "cierre",
-    "operaciones": 729
    },
    "TXS8X": {
     "px": 99.956,
     "origen": "cierre",
     "operaciones": 4
    },
-   "AN29X": {
-    "px": 120048.495,
-    "origen": "cierre",
-    "operaciones": 0
-   },
    "TXS7X": {
     "px": 114.9263,
     "origen": "cierre",
     "operaciones": 4
    },
-   "BPA8X": {
-    "px": 139572.616,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TX28X": {
-    "px": 1425.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "C27DX": {
-    "px": 39932.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "GE41": {
-    "px": 105500.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "BPB8X": {
-    "px": 134356.0,
-    "origen": "cierre",
-    "operaciones": 1
-   },
-   "BA7DX": {
-    "px": 103061.516,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "BPOA8": {
-    "px": 136980.0,
-    "origen": "cierre",
-    "operaciones": 29
-   },
-   "GE38X": {
-    "px": 115727.4,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "BDC36": {
-    "px": 164500.0,
-    "origen": "cierre",
-    "operaciones": 6
-   },
-   "TVPPX": {
-    "px": 10.936,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "GE41X": {
-    "px": 6464.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "RNG23": {
-    "px": 0.01,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TFU27": {
-    "px": 32000.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TXY7X": {
-    "px": 129.6,
-    "origen": "cierre",
-    "operaciones": 10
-   },
-   "NDT11": {
-    "px": 24263.503,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "GE38": {
-    "px": 36988.7904,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "SFN7X": {
-    "px": 101.67,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TZV27": {
-    "px": 159510.0,
-    "origen": "cierre",
-    "operaciones": 59
-   },
-   "TXMJ0": {
-    "px": 86.3,
-    "origen": "cierre",
-    "operaciones": 370
-   },
-   "TXJ0X": {
-    "px": 86.6,
-    "origen": "cierre",
-    "operaciones": 14
-   },
-   "TXD6X": {
-    "px": 321.6718174,
-    "origen": "cierre",
-    "operaciones": 21
-   },
-   "COD7X": {
-    "px": 186.15,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "PBM28": {
-    "px": 85.2173,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TXD7X": {
-    "px": 293.632,
-    "origen": "cierre",
-    "operaciones": 5
-   },
-   "AL29": {
-    "px": 84230.0,
-    "origen": "cierre",
-    "operaciones": 1414
-   },
-   "TJ7X": {
-    "px": 132.82,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "AL41": {
-    "px": 97800.0,
-    "origen": "cierre",
-    "operaciones": 904
-   },
-   "BB37D": {
-    "px": 105120.0,
-    "origen": "cierre",
-    "operaciones": 21
-   },
-   "BPOB7": {
-    "px": 172680.0,
-    "origen": "cierre",
-    "operaciones": 705
-   },
-   "TVD8X": {
-    "px": 122660.737,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "GD29X": {
-    "px": 85107.123,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "NDG34": {
-    "px": 163000.0,
-    "origen": "cierre",
-    "operaciones": 10
-   },
-   "PMD6X": {
-    "px": 102.935,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "AO29X": {
-    "px": 118150.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "COY27": {
-    "px": 168.1331,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "BPA7X": {
-    "px": 172849.41,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TX31X": {
-    "px": 1451.063,
-    "origen": "cierre",
-    "operaciones": 0
-   },
    "PMA28": {
     "px": 117.0,
-    "origen": "cierre",
-    "operaciones": 1
-   },
-   "BPC7X": {
-    "px": 173270.0,
     "origen": "cierre",
     "operaciones": 1
    },
@@ -1759,25 +1509,10 @@
     "origen": "cierre",
     "operaciones": 2093
    },
-   "TML27": {
-    "px": 113.9,
-    "origen": "cierre",
-    "operaciones": 64
-   },
    "CO35": {
     "px": 152000.0,
     "origen": "cierre",
     "operaciones": 12
-   },
-   "TXD9X": {
-    "px": 89.1228715,
-    "origen": "cierre",
-    "operaciones": 8
-   },
-   "AO27X": {
-    "px": 169792.987,
-    "origen": "cierre",
-    "operaciones": 2
    },
    "COD7": {
     "px": 187.3,
@@ -1794,11 +1529,6 @@
     "origen": "cierre",
     "operaciones": 0
    },
-   "TML7X": {
-    "px": 113.969,
-    "origen": "cierre",
-    "operaciones": 11
-   },
    "PARPX": {
     "px": 37325.0,
     "origen": "cierre",
@@ -1809,75 +1539,30 @@
     "origen": "cierre",
     "operaciones": 3
    },
-   "TX28": {
-    "px": 1426.0,
-    "origen": "cierre",
-    "operaciones": 271
-   },
-   "PUL26": {
-    "px": 39961.8377,
-    "origen": "cierre",
-    "operaciones": 0
-   },
    "BA37D": {
     "px": 102560.0,
     "origen": "cierre",
     "operaciones": 140
-   },
-   "DICPX": {
-    "px": 48391.136,
-    "origen": "cierre",
-    "operaciones": 3
-   },
-   "TY27P": {
-    "px": 0.01,
-    "origen": "cierre",
-    "operaciones": 0
    },
    "TU27X": {
     "px": 59000.0,
     "origen": "cierre",
     "operaciones": 0
    },
-   "AL30": {
-    "px": 83170.0,
-    "origen": "cierre",
-    "operaciones": 73689
-   },
    "AL41X": {
     "px": 96894.068,
     "origen": "cierre",
     "operaciones": 0
-   },
-   "PMM29": {
-    "px": 64300.0,
-    "origen": "cierre",
-    "operaciones": 42
    },
    "PUA6X": {
     "px": 172362.1363333,
     "origen": "cierre",
     "operaciones": 0
    },
-   "T2D8X": {
-    "px": 89.5,
-    "origen": "cierre",
-    "operaciones": 7
-   },
-   "GD30": {
-    "px": 85060.0,
-    "origen": "cierre",
-    "operaciones": 4830
-   },
    "SJO35": {
     "px": 153700.0,
     "origen": "cierre",
     "operaciones": 12
-   },
-   "BPOC7": {
-    "px": 173100.0,
-    "origen": "cierre",
-    "operaciones": 1043
    },
    "TA7X": {
     "px": 140.976,
@@ -1889,45 +1574,15 @@
     "origen": "cierre",
     "operaciones": 1
    },
-   "CO32": {
-    "px": 169880.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TXMJ9": {
-    "px": 95.0,
-    "origen": "cierre",
-    "operaciones": 442
-   },
-   "TTD26": {
-    "px": 179.43,
-    "origen": "cierre",
-    "operaciones": 217
-   },
    "PARP": {
     "px": 32490.0,
     "origen": "cierre",
     "operaciones": 24
    },
-   "DICP": {
-    "px": 48460.0,
-    "origen": "cierre",
-    "operaciones": 436
-   },
-   "NDG4X": {
-    "px": 162384.8435,
-    "origen": "cierre",
-    "operaciones": 0
-   },
    "TVPE": {
     "px": 18000.0,
     "origen": "cierre",
     "operaciones": 1
-   },
-   "GD41": {
-    "px": 103330.0,
-    "origen": "cierre",
-    "operaciones": 2002
    },
    "T30J7": {
     "px": 132.525,
@@ -1939,11 +1594,6 @@
     "origen": "cierre",
     "operaciones": 194
    },
-   "TE7X": {
-    "px": 157.056,
-    "origen": "cierre",
-    "operaciones": 5
-   },
    "TXA7X": {
     "px": 132.2,
     "origen": "cierre",
@@ -1954,170 +1604,10 @@
     "origen": "cierre",
     "operaciones": 0
    },
-   "TXMD8": {
-    "px": 96.24,
-    "origen": "cierre",
-    "operaciones": 269
-   },
-   "TXO7X": {
-    "px": 103.9286371,
-    "origen": "cierre",
-    "operaciones": 3
-   },
-   "PUA36": {
-    "px": 175540.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "BPOB8": {
-    "px": 134480.0,
-    "origen": "cierre",
-    "operaciones": 489
-   },
-   "ERF25": {
-    "px": 61100.0,
-    "origen": "cierre",
-    "operaciones": 4
-   },
-   "BC37E": {
-    "px": 96700.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "BPB7X": {
-    "px": 163545.9,
-    "origen": "cierre",
-    "operaciones": 7
-   },
-   "TZXS7": {
-    "px": 114.9,
-    "origen": "cierre",
-    "operaciones": 228
-   },
-   "PBA8X": {
-    "px": 113.472,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TZV28": {
-    "px": 133400.0,
-    "origen": "cierre",
-    "operaciones": 52
-   },
-   "TY7X": {
-    "px": 131.95,
-    "origen": "cierre",
-    "operaciones": 10
-   },
-   "TZXD8": {
-    "px": 88.8,
-    "origen": "cierre",
-    "operaciones": 75
-   },
-   "BPOD7": {
-    "px": 173200.0,
-    "origen": "cierre",
-    "operaciones": 809
-   },
-   "T15E7": {
-    "px": 156.565,
-    "origen": "cierre",
-    "operaciones": 580
-   },
-   "GD38": {
-    "px": 117450.0,
-    "origen": "cierre",
-    "operaciones": 1327
-   },
-   "BB7DX": {
-    "px": 106496.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "PM29X": {
-    "px": 71650.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "BC37D": {
-    "px": 102500.0,
-    "origen": "cierre",
-    "operaciones": 5
-   },
-   "DIP0": {
-    "px": 48600.0,
-    "origen": "cierre",
-    "operaciones": 3
-   },
-   "AL29X": {
-    "px": 84551.234,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TXM8X": {
-    "px": 104.6,
-    "origen": "cierre",
-    "operaciones": 3
-   },
-   "PAE0": {
-    "px": 0.01,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "GD29": {
-    "px": 86300.0,
-    "origen": "cierre",
-    "operaciones": 1178
-   },
-   "BB37E": {
-    "px": 0.01,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TZXD7": {
-    "px": 292.75,
-    "origen": "cierre",
-    "operaciones": 365
-   },
-   "TMG7X": {
-    "px": 124.173,
-    "origen": "cierre",
-    "operaciones": 7
-   },
-   "CO24D": {
-    "px": 0.01,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "CO27D": {
-    "px": 140346.1656,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TVPY": {
-    "px": 6700.0,
-    "origen": "cierre",
-    "operaciones": 5
-   },
-   "TVPA": {
-    "px": 2000.0,
-    "origen": "cierre",
-    "operaciones": 12
-   },
    "TZX28": {
     "px": 364.5,
     "origen": "cierre",
     "operaciones": 792
-   },
-   "TVPAX": {
-    "px": 3035.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "S24DX": {
-    "px": 85300.0,
-    "origen": "cierre",
-    "operaciones": 0
    },
    "AO27": {
     "px": 170000.0,
@@ -2134,20 +1624,10 @@
     "origen": "cierre",
     "operaciones": 6
    },
-   "TXJ9X": {
-    "px": 95.1,
-    "origen": "cierre",
-    "operaciones": 7
-   },
    "GD35": {
     "px": 109350.0,
     "origen": "cierre",
     "operaciones": 2905
-   },
-   "TMF27": {
-    "px": 129.5,
-    "origen": "cierre",
-    "operaciones": 238
    },
    "PMM7X": {
     "px": 272.0,
@@ -2164,6 +1644,16 @@
     "origen": "cierre",
     "operaciones": 28
    },
+   "TXJ9X": {
+    "px": 95.1,
+    "origen": "cierre",
+    "operaciones": 7
+   },
+   "TMF27": {
+    "px": 129.5,
+    "origen": "cierre",
+    "operaciones": 238
+   },
    "TZX7X": {
     "px": 426.25,
     "origen": "cierre",
@@ -2179,53 +1669,283 @@
     "origen": "cierre",
     "operaciones": 0
    },
-   "GD41X": {
-    "px": 103589.0,
-    "origen": "cierre",
-    "operaciones": 1
-   },
    "AL30X": {
     "px": 82191.564,
     "origen": "cierre",
     "operaciones": 3
    },
-   "TZV7X": {
-    "px": 159600.0,
+   "TY30X": {
+    "px": 101.6802377,
+    "origen": "cierre",
+    "operaciones": 5
+   },
+   "AO28": {
+    "px": 132200.0,
+    "origen": "cierre",
+    "operaciones": 3792
+   },
+   "CY27X": {
+    "px": 231.15,
     "origen": "cierre",
     "operaciones": 0
    },
-   "TZXO7": {
-    "px": 103.8,
+   "TXJ8X": {
+    "px": 103.9666667,
     "origen": "cierre",
-    "operaciones": 93
+    "operaciones": 6
    },
-   "SJO5X": {
-    "px": 156939.552,
+   "BAM27": {
+    "px": 53.0,
     "origen": "cierre",
     "operaciones": 0
    },
-   "TVY0X": {
-    "px": 179.95,
+   "PMM27": {
+    "px": 86.5568,
     "origen": "cierre",
     "operaciones": 0
+   },
+   "GE38X": {
+    "px": 115727.4,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TFU27": {
+    "px": 32000.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "NDT11": {
+    "px": 24263.503,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "SFN7X": {
+    "px": 101.67,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXJ0X": {
+    "px": 86.6,
+    "origen": "cierre",
+    "operaciones": 14
+   },
+   "PBM28": {
+    "px": 85.2173,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "AL29": {
+    "px": 84230.0,
+    "origen": "cierre",
+    "operaciones": 1414
+   },
+   "TJ7X": {
+    "px": 132.82,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BB37D": {
+    "px": 105120.0,
+    "origen": "cierre",
+    "operaciones": 21
+   },
+   "TVD8X": {
+    "px": 122660.737,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "NDG34": {
+    "px": 163000.0,
+    "origen": "cierre",
+    "operaciones": 10
+   },
+   "AO29X": {
+    "px": 118150.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BPA7X": {
+    "px": 172849.41,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TVPAX": {
+    "px": 3035.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "S24DX": {
+    "px": 85300.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "DIP0": {
+    "px": 48600.0,
+    "origen": "cierre",
+    "operaciones": 3
+   },
+   "AL29X": {
+    "px": 84551.234,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXM8X": {
+    "px": 104.6,
+    "origen": "cierre",
+    "operaciones": 3
+   },
+   "GD29": {
+    "px": 86300.0,
+    "origen": "cierre",
+    "operaciones": 1178
+   },
+   "TZXA7": {
+    "px": 131.6,
+    "origen": "cierre",
+    "operaciones": 72
+   },
+   "AO28X": {
+    "px": 130920.426,
+    "origen": "cierre",
+    "operaciones": 4
+   },
+   "CEDI": {
+    "px": 120000.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TVPP": {
+    "px": 6.7,
+    "origen": "cierre",
+    "operaciones": 57
+   },
+   "CH24D": {
+    "px": 29754.62,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "T31Y7": {
+    "px": 132.0,
+    "origen": "cierre",
+    "operaciones": 729
+   },
+   "AN29X": {
+    "px": 120048.495,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BPA8X": {
+    "px": 139572.616,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BPOB8": {
+    "px": 134480.0,
+    "origen": "cierre",
+    "operaciones": 489
+   },
+   "TZXS7": {
+    "px": 114.9,
+    "origen": "cierre",
+    "operaciones": 228
+   },
+   "PBA8X": {
+    "px": 113.472,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TY7X": {
+    "px": 131.95,
+    "origen": "cierre",
+    "operaciones": 10
+   },
+   "TZXD8": {
+    "px": 88.8,
+    "origen": "cierre",
+    "operaciones": 75
+   },
+   "T15E7": {
+    "px": 156.565,
+    "origen": "cierre",
+    "operaciones": 580
+   },
+   "BB7DX": {
+    "px": 106496.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BC37D": {
+    "px": 102500.0,
+    "origen": "cierre",
+    "operaciones": 5
    },
    "TMVE8": {
     "px": 149790.0,
     "origen": "cierre",
     "operaciones": 1553
    },
-   "PMD26": {
-    "px": 105.5,
-    "origen": "cierre",
-    "operaciones": 0
-   },
    "TZX8X": {
     "px": 365.164,
     "origen": "cierre",
     "operaciones": 1
    },
+   "GD41X": {
+    "px": 103589.0,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "TZV7X": {
+    "px": 159600.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "SJO5X": {
+    "px": 156939.552,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TZXY7": {
+    "px": 129.55,
+    "origen": "cierre",
+    "operaciones": 208
+   },
+   "CUAP": {
+    "px": 38190.0,
+    "origen": "cierre",
+    "operaciones": 90
+   },
+   "TZXO7": {
+    "px": 103.8,
+    "origen": "cierre",
+    "operaciones": 93
+   },
+   "PMD26": {
+    "px": 105.5,
+    "origen": "cierre",
+    "operaciones": 0
+   },
    "TVY0": {
     "px": 5100.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "CUAPX": {
+    "px": 45375.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BA37E": {
+    "px": 0.01,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "GD35X": {
+    "px": 108108.0,
+    "origen": "cierre",
+    "operaciones": 2
+   },
+   "JUS22": {
+    "px": 12771.9769,
     "origen": "cierre",
     "operaciones": 0
    },
@@ -2233,11 +1953,6 @@
     "px": 107720.0,
     "origen": "cierre",
     "operaciones": 2636
-   },
-   "CUAPX": {
-    "px": 45375.0,
-    "origen": "cierre",
-    "operaciones": 0
    },
    "TMG8X": {
     "px": 108.4199181,
@@ -2254,11 +1969,6 @@
     "origen": "cierre",
     "operaciones": 4
    },
-   "BA37E": {
-    "px": 0.01,
-    "origen": "cierre",
-    "operaciones": 0
-   },
    "TXM9X": {
     "px": 95.7693034,
     "origen": "cierre",
@@ -2268,11 +1978,6 @@
     "px": 115.027,
     "origen": "cierre",
     "operaciones": 0
-   },
-   "GD35X": {
-    "px": 108108.0,
-    "origen": "cierre",
-    "operaciones": 2
    },
    "TZXS8": {
     "px": 98.6,
@@ -2284,18 +1989,8 @@
     "origen": "cierre",
     "operaciones": 366
    },
-   "JUS22": {
-    "px": 12771.9769,
-    "origen": "cierre",
-    "operaciones": 0
-   },
    "SFN27": {
     "px": 41.8066,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TVPYX": {
-    "px": 4202.946,
     "origen": "cierre",
     "operaciones": 0
    },
@@ -2309,20 +2004,10 @@
     "origen": "cierre",
     "operaciones": 136
    },
-   "CO24X": {
-    "px": 132367.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
    "BPOA7": {
     "px": 171700.0,
     "origen": "cierre",
     "operaciones": 42
-   },
-   "BC28X": {
-    "px": 106.6,
-    "origen": "cierre",
-    "operaciones": 0
    },
    "TXMD9": {
     "px": 89.35,
@@ -2339,6 +2024,331 @@
     "origen": "cierre",
     "operaciones": 365
    },
+   "AL35": {
+    "px": 103140.0,
+    "origen": "cierre",
+    "operaciones": 1764
+   },
+   "ERM33": {
+    "px": 155000.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TZXM9": {
+    "px": 95.5,
+    "origen": "cierre",
+    "operaciones": 44
+   },
+   "TTD6X": {
+    "px": 179.686,
+    "origen": "cierre",
+    "operaciones": 5
+   },
+   "TVE8X": {
+    "px": 149300.0,
+    "origen": "cierre",
+    "operaciones": 4
+   },
+   "TXD8X": {
+    "px": 96.435,
+    "origen": "cierre",
+    "operaciones": 4
+   },
+   "SA24D": {
+    "px": 43710.0,
+    "origen": "cierre",
+    "operaciones": 4
+   },
+   "BPC7X": {
+    "px": 173270.0,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "TML27": {
+    "px": 113.9,
+    "origen": "cierre",
+    "operaciones": 64
+   },
+   "TXD9X": {
+    "px": 89.1228715,
+    "origen": "cierre",
+    "operaciones": 8
+   },
+   "TML7X": {
+    "px": 113.969,
+    "origen": "cierre",
+    "operaciones": 11
+   },
+   "TX28": {
+    "px": 1426.0,
+    "origen": "cierre",
+    "operaciones": 271
+   },
+   "PUL26": {
+    "px": 39961.8377,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "DICPX": {
+    "px": 48391.136,
+    "origen": "cierre",
+    "operaciones": 3
+   },
+   "TY27P": {
+    "px": 0.01,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "AL30": {
+    "px": 83170.0,
+    "origen": "cierre",
+    "operaciones": 73689
+   },
+   "PMM29": {
+    "px": 64300.0,
+    "origen": "cierre",
+    "operaciones": 42
+   },
+   "T2D8X": {
+    "px": 89.5,
+    "origen": "cierre",
+    "operaciones": 7
+   },
+   "GD30": {
+    "px": 85060.0,
+    "origen": "cierre",
+    "operaciones": 4830
+   },
+   "BPOC7": {
+    "px": 173100.0,
+    "origen": "cierre",
+    "operaciones": 1043
+   },
+   "CO32": {
+    "px": 169880.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXMJ9": {
+    "px": 95.0,
+    "origen": "cierre",
+    "operaciones": 442
+   },
+   "TTD26": {
+    "px": 179.43,
+    "origen": "cierre",
+    "operaciones": 217
+   },
+   "DICP": {
+    "px": 48460.0,
+    "origen": "cierre",
+    "operaciones": 436
+   },
+   "NDG4X": {
+    "px": 162384.8435,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "GD41": {
+    "px": 103330.0,
+    "origen": "cierre",
+    "operaciones": 2002
+   },
+   "TE7X": {
+    "px": 157.056,
+    "origen": "cierre",
+    "operaciones": 5
+   },
+   "PAE0": {
+    "px": 0.01,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BB37E": {
+    "px": 0.01,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "CO24D": {
+    "px": 0.01,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TX28X": {
+    "px": 1425.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "GE41": {
+    "px": 105500.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BPB8X": {
+    "px": 134356.0,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "AO27X": {
+    "px": 169792.987,
+    "origen": "cierre",
+    "operaciones": 2
+   },
+   "TVPY": {
+    "px": 6700.0,
+    "origen": "cierre",
+    "operaciones": 5
+   },
+   "TVPA": {
+    "px": 2000.0,
+    "origen": "cierre",
+    "operaciones": 12
+   },
+   "GE29": {
+    "px": 71731.392,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "RNG23": {
+    "px": 0.01,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXY7X": {
+    "px": 129.6,
+    "origen": "cierre",
+    "operaciones": 10
+   },
+   "GE38": {
+    "px": 36988.7904,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TZV27": {
+    "px": 159510.0,
+    "origen": "cierre",
+    "operaciones": 59
+   },
+   "TXMJ0": {
+    "px": 86.3,
+    "origen": "cierre",
+    "operaciones": 370
+   },
+   "TXD6X": {
+    "px": 321.6718174,
+    "origen": "cierre",
+    "operaciones": 21
+   },
+   "COD7X": {
+    "px": 186.15,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXD7X": {
+    "px": 293.632,
+    "origen": "cierre",
+    "operaciones": 5
+   },
+   "NDT5X": {
+    "px": 92307.624,
+    "origen": "cierre",
+    "operaciones": 8
+   },
+   "TX31": {
+    "px": 1438.0,
+    "origen": "cierre",
+    "operaciones": 785
+   },
+   "PAY5": {
+    "px": 0.01,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BA7DX": {
+    "px": 103061.516,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BPOA8": {
+    "px": 136980.0,
+    "origen": "cierre",
+    "operaciones": 29
+   },
+   "BDC36": {
+    "px": 164500.0,
+    "origen": "cierre",
+    "operaciones": 6
+   },
+   "TVPPX": {
+    "px": 10.936,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "GE41X": {
+    "px": 6464.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXO7X": {
+    "px": 103.9286371,
+    "origen": "cierre",
+    "operaciones": 3
+   },
+   "PUA36": {
+    "px": 175540.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "ERF25": {
+    "px": 61100.0,
+    "origen": "cierre",
+    "operaciones": 4
+   },
+   "BC37E": {
+    "px": 96700.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BPB7X": {
+    "px": 163545.9,
+    "origen": "cierre",
+    "operaciones": 7
+   },
+   "C27DX": {
+    "px": 39932.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXMD8": {
+    "px": 96.24,
+    "origen": "cierre",
+    "operaciones": 269
+   },
+   "BPD7X": {
+    "px": 175380.0,
+    "origen": "cierre",
+    "operaciones": 10
+   },
+   "TZX27": {
+    "px": 425.9,
+    "origen": "cierre",
+    "operaciones": 237
+   },
+   "TVPYX": {
+    "px": 4202.946,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "CO24X": {
+    "px": 132367.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BC28X": {
+    "px": 106.6,
+    "origen": "cierre",
+    "operaciones": 0
+   },
    "TXMJ8": {
     "px": 103.8,
     "origen": "cierre",
@@ -2349,18 +2359,8 @@
     "origen": "cierre",
     "operaciones": 826
    },
-   "AL35": {
-    "px": 103140.0,
-    "origen": "cierre",
-    "operaciones": 1764
-   },
    "BAM7X": {
     "px": 51.96,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "ERM33": {
-    "px": 155000.0,
     "origen": "cierre",
     "operaciones": 0
    },
@@ -2369,88 +2369,68 @@
     "origen": "cierre",
     "operaciones": 0
    },
-   "TZXM9": {
-    "px": 95.5,
+   "AL41": {
+    "px": 97800.0,
     "origen": "cierre",
-    "operaciones": 44
+    "operaciones": 904
    },
-   "GD46X": {
-    "px": 97234.781,
+   "BPOB7": {
+    "px": 172680.0,
+    "origen": "cierre",
+    "operaciones": 705
+   },
+   "GD29X": {
+    "px": 85107.123,
     "origen": "cierre",
     "operaciones": 0
    },
-   "GE29": {
-    "px": 71731.392,
+   "PMD6X": {
+    "px": 102.935,
     "origen": "cierre",
     "operaciones": 0
    },
-   "TTD6X": {
-    "px": 179.686,
-    "origen": "cierre",
-    "operaciones": 5
-   },
-   "BPD7X": {
-    "px": 175380.0,
-    "origen": "cierre",
-    "operaciones": 10
-   },
-   "AO28": {
-    "px": 132200.0,
-    "origen": "cierre",
-    "operaciones": 3792
-   },
-   "TZX27": {
-    "px": 425.9,
-    "origen": "cierre",
-    "operaciones": 237
-   },
-   "CY27X": {
-    "px": 231.15,
+   "COY27": {
+    "px": 168.1331,
     "origen": "cierre",
     "operaciones": 0
    },
-   "TY30X": {
-    "px": 101.6802377,
+   "TX31X": {
+    "px": 1451.063,
     "origen": "cierre",
-    "operaciones": 5
+    "operaciones": 0
    },
-   "TXJ8X": {
-    "px": 103.9666667,
+   "TVY0X": {
+    "px": 179.95,
     "origen": "cierre",
-    "operaciones": 6
-   },
-   "TZXM8": {
-    "px": 104.65,
-    "origen": "cierre",
-    "operaciones": 57
-   },
-   "TZXY7": {
-    "px": 129.55,
-    "origen": "cierre",
-    "operaciones": 208
+    "operaciones": 0
    },
    "TZVD8": {
     "px": 121900.0,
     "origen": "cierre",
     "operaciones": 48
    },
-   "TVE8X": {
-    "px": 149300.0,
+   "TZV28": {
+    "px": 133400.0,
     "origen": "cierre",
-    "operaciones": 4
+    "operaciones": 52
    },
-   "CUAP": {
-    "px": 38190.0,
+   "BPOD7": {
+    "px": 173200.0,
     "origen": "cierre",
-    "operaciones": 90
+    "operaciones": 809
    },
-   "BAM27": {
-    "px": 53.0,
+   "GD38": {
+    "px": 117450.0,
+    "origen": "cierre",
+    "operaciones": 1327
+   },
+   "PM29X": {
+    "px": 71650.0,
     "origen": "cierre",
     "operaciones": 0
    },
-   "PMM27": {
-    "px": 86.5568,
+   "GD46X": {
+    "px": 97234.781,
     "origen": "cierre",
     "operaciones": 0
    },
@@ -2468,20 +2448,40 @@
     "px": 144474.265,
     "origen": "cierre",
     "operaciones": 0
+   },
+   "TZXD7": {
+    "px": 292.75,
+    "origen": "cierre",
+    "operaciones": 365
+   },
+   "TMG7X": {
+    "px": 124.173,
+    "origen": "cierre",
+    "operaciones": 7
+   },
+   "CO27D": {
+    "px": 140346.1656,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TZXM8": {
+    "px": 104.65,
+    "origen": "cierre",
+    "operaciones": 57
    }
   }
  },
  "fecha_precios": "2026-12-03",
  "futuros": [
   {
-   "symbol": "DODIC26",
+   "symbol": "DODIC26M",
    "vto": "2026-12-30",
    "px": 1639.0,
    "origen": "cierre",
    "interes_abierto": 0.0
   },
   {
-   "symbol": "DODIC26M",
+   "symbol": "DODIC26",
    "vto": "2026-12-30",
    "px": 1639.0,
    "origen": "cierre",
@@ -2502,14 +2502,14 @@
    "interes_abierto": 0.0
   },
   {
-   "symbol": "DOMAR27",
+   "symbol": "DOMAR27M",
    "vto": "2027-03-31",
    "px": 1745.0,
    "origen": "cierre",
    "interes_abierto": 0.0
   },
   {
-   "symbol": "DOMAR27M",
+   "symbol": "DOMAR27",
    "vto": "2027-03-31",
    "px": 1745.0,
    "origen": "cierre",
@@ -2523,18 +2523,13 @@
     "origen": "cierre",
     "operaciones": 0
    },
-   "AO28D": {
-    "px": 79.8,
+   "TY30Y": {
+    "px": 0.06,
     "origen": "cierre",
-    "operaciones": 793
+    "operaciones": 0
    },
-   "GD35Y": {
-    "px": 65.876,
-    "origen": "cierre",
-    "operaciones": 2
-   },
-   "BPB8Y": {
-    "px": 85.541,
+   "TXY7D": {
+    "px": 0.082,
     "origen": "cierre",
     "operaciones": 0
    },
@@ -2543,458 +2538,8 @@
     "origen": "cierre",
     "operaciones": 0
    },
-   "TMF7D": {
-    "px": 0.078,
-    "origen": "cierre",
-    "operaciones": 4
-   },
-   "TXD9D": {
-    "px": 0.054,
-    "origen": "cierre",
-    "operaciones": 1
-   },
-   "TZX7D": {
-    "px": 0.252,
-    "origen": "cierre",
-    "operaciones": 2
-   },
-   "TJ7Y": {
-    "px": 0.082,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TZX8D": {
-    "px": 0.223,
-    "origen": "cierre",
-    "operaciones": 6
-   },
-   "TXS8Y": {
-    "px": 0.061,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TXJ0Y": {
-    "px": 0.054,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TVPPY": {
-    "px": 0.6,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TMF8D": {
-    "px": 0.069,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TE7Y": {
-    "px": 0.089,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "BPB7Y": {
-    "px": 105.5,
-    "origen": "cierre",
-    "operaciones": 1
-   },
-   "EM33D": {
-    "px": 101.8,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TE7D": {
-    "px": 0.095,
-    "origen": "cierre",
-    "operaciones": 1
-   },
-   "GD46Y": {
-    "px": 59.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "CUAPY": {
-    "px": 28.2525,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "PUA6D": {
-    "px": 110.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TXM9D": {
-    "px": 0.057,
-    "origen": "cierre",
-    "operaciones": 1
-   },
-   "TXM7Y": {
-    "px": 0.143,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TMG8D": {
-    "px": 0.065,
-    "origen": "cierre",
-    "operaciones": 1
-   },
-   "TXD9Y": {
-    "px": 0.056,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "BPD7D": {
-    "px": 104.5,
-    "origen": "cierre",
-    "operaciones": 200
-   },
-   "TXM9Y": {
-    "px": 0.056,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "GD35D": {
-    "px": 66.1,
-    "origen": "cierre",
-    "operaciones": 873
-   },
-   "TX28Y": {
-    "px": 0.862,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "GD38D": {
-    "px": 70.94,
-    "origen": "cierre",
-    "operaciones": 333
-   },
-   "DIP0D": {
-    "px": 31.6,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TXA7Y": {
-    "px": 0.08,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TXD7Y": {
-    "px": 0.19,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "BC7DD": {
-    "px": 68.6655,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "PARPD": {
-    "px": 19.34,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "T2D8Y": {
-    "px": 0.055,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "CO32D": {
-    "px": 104.3,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TXJ9D": {
-    "px": 0.057,
-    "origen": "cierre",
-    "operaciones": 1
-   },
-   "TXJ8Y": {
-    "px": 0.065,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TXJ8D": {
-    "px": 0.063,
-    "origen": "cierre",
-    "operaciones": 2
-   },
-   "BA7DD": {
-    "px": 61.52,
-    "origen": "cierre",
-    "operaciones": 34
-   },
-   "GD46D": {
-    "px": 58.14,
-    "origen": "cierre",
-    "operaciones": 87
-   },
-   "NDG4D": {
-    "px": 97.54,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "AE38Y": {
-    "px": 65.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "PM29Y": {
-    "px": 51.282,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TZX7Y": {
-    "px": 0.164,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "GD41D": {
-    "px": 62.47,
-    "origen": "cierre",
-    "operaciones": 440
-   },
-   "TXY7D": {
-    "px": 0.082,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TML7Y": {
-    "px": 0.068,
-    "origen": "cierre",
-    "operaciones": 4
-   },
-   "TVY0D": {
-    "px": 3.45,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "AN29D": {
-    "px": 72.31,
-    "origen": "cierre",
-    "operaciones": 192
-   },
-   "C27DY": {
-    "px": 70.368,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TXM8Y": {
-    "px": 0.064,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "C27DD": {
-    "px": 84.5014,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "BPD7Y": {
-    "px": 105.5,
-    "origen": "cierre",
-    "operaciones": 1
-   },
-   "TX31D": {
-    "px": 0.857,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "AL41Y": {
-    "px": 60.839,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TXD7D": {
-    "px": 0.178,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TMF8Y": {
-    "px": 0.071,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TVD8Y": {
-    "px": 72.2,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TZV7D": {
-    "px": 96.45,
-    "origen": "cierre",
-    "operaciones": 1
-   },
-   "TZV8Y": {
-    "px": 80.63,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TJ7D": {
-    "px": 0.079,
-    "origen": "cierre",
-    "operaciones": 4
-   },
-   "AO29D": {
-    "px": 72.75,
-    "origen": "cierre",
-    "operaciones": 466
-   },
-   "BC36D": {
-    "px": 97.08,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "AL30D": {
-    "px": 50.24,
-    "origen": "cierre",
-    "operaciones": 107160
-   },
-   "DICPD": {
-    "px": 28.131,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "PMA8Y": {
-    "px": 0.074,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TVPAY": {
-    "px": 10.504,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TXJ9Y": {
-    "px": 0.055,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TA7D": {
-    "px": 0.085,
-    "origen": "cierre",
-    "operaciones": 2
-   },
-   "AO27Y": {
-    "px": 103.0,
-    "origen": "cierre",
-    "operaciones": 2
-   },
-   "BB7DD": {
-    "px": 65.89,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "T2D8D": {
-    "px": 0.056,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "GD29Y": {
-    "px": 55.792,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "JUS2D": {
-    "px": 0.01,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TXD8D": {
-    "px": 0.056,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TXM7D": {
-    "px": 0.146,
-    "origen": "cierre",
-    "operaciones": 1
-   },
-   "AE38D": {
-    "px": 65.27,
-    "origen": "cierre",
-    "operaciones": 996
-   },
-   "TU27Y": {
-    "px": 56.04,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "AL35Y": {
-    "px": 64.907,
-    "origen": "cierre",
-    "operaciones": 0
-   },
    "BPA8Y": {
     "px": 91.513,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TVPPD": {
-    "px": 0.01,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "CUAPD": {
-    "px": 22.6,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TTD6D": {
-    "px": 0.109,
-    "origen": "cierre",
-    "operaciones": 8
-   },
-   "AO27D": {
-    "px": 102.7,
-    "origen": "cierre",
-    "operaciones": 589
-   },
-   "TXJ0D": {
-    "px": 0.052,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "BB7DY": {
-    "px": 59.3,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "BPB7D": {
-    "px": 104.15,
-    "origen": "cierre",
-    "operaciones": 63
-   },
-   "AL35D": {
-    "px": 62.29,
-    "origen": "cierre",
-    "operaciones": 603
-   },
-   "TMF7Y": {
-    "px": 0.076,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TX28D": {
-    "px": 0.851,
-    "origen": "cierre",
-    "operaciones": 3
-   },
-   "TU27D": {
-    "px": 14.9129,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TXD6D": {
-    "px": 0.196,
-    "origen": "cierre",
-    "operaciones": 4
-   },
-   "BPA7D": {
-    "px": 103.4,
-    "origen": "cierre",
-    "operaciones": 7
-   },
-   "S24DD": {
-    "px": 28.1149,
     "origen": "cierre",
     "operaciones": 0
    },
@@ -3003,83 +2548,18 @@
     "origen": "cierre",
     "operaciones": 0
    },
-   "BPB8D": {
-    "px": 81.0,
-    "origen": "cierre",
-    "operaciones": 46
-   },
-   "TY30Y": {
-    "px": 0.06,
+   "TVY0D": {
+    "px": 3.45,
     "origen": "cierre",
     "operaciones": 0
    },
-   "TX31Y": {
-    "px": 0.873,
+   "BPB8Y": {
+    "px": 85.541,
     "origen": "cierre",
     "operaciones": 0
    },
-   "TXS7Y": {
-    "px": 0.0719964,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "BPA7Y": {
-    "px": 101.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TY7D": {
-    "px": 0.08,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "CO35Y": {
-    "px": 100.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "GD38Y": {
-    "px": 74.9,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "BPA8D": {
-    "px": 83.52,
-    "origen": "cierre",
-    "operaciones": 4
-   },
-   "AL30Y": {
-    "px": 50.2152381,
-    "origen": "cierre",
-    "operaciones": 13
-   },
-   "TMG7Y": {
-    "px": 0.074,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "PM29D": {
-    "px": 37.6,
-    "origen": "cierre",
-    "operaciones": 3
-   },
-   "BPC7Y": {
-    "px": 103.804,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TVPYD": {
-    "px": 7.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "BC28Y": {
-    "px": 0.633,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TZV8D": {
-    "px": 77.0,
+   "PAY0D": {
+    "px": 28.9235,
     "origen": "cierre",
     "operaciones": 0
    },
@@ -3088,43 +2568,48 @@
     "origen": "cierre",
     "operaciones": 1540
    },
-   "AO29Y": {
-    "px": 72.943,
+   "TXD9D": {
+    "px": 0.054,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "BPC7Y": {
+    "px": 103.804,
     "origen": "cierre",
     "operaciones": 0
+   },
+   "TMF7D": {
+    "px": 0.078,
+    "origen": "cierre",
+    "operaciones": 4
    },
    "TY7Y": {
     "px": 0.082,
     "origen": "cierre",
     "operaciones": 0
    },
-   "TXS7D": {
-    "px": 0.07,
-    "origen": "cierre",
-    "operaciones": 1
-   },
-   "GD29D": {
-    "px": 52.15,
-    "origen": "cierre",
-    "operaciones": 254
-   },
-   "AO28Y": {
-    "px": 79.5,
+   "TXJ8Y": {
+    "px": 0.065,
     "origen": "cierre",
     "operaciones": 0
    },
-   "PARPY": {
-    "px": 21.14,
+   "TJ7Y": {
+    "px": 0.082,
     "origen": "cierre",
     "operaciones": 0
    },
-   "TXD8Y": {
-    "px": 0.058,
+   "AL41Y": {
+    "px": 60.839,
     "origen": "cierre",
     "operaciones": 0
    },
-   "CO35D": {
-    "px": 90.03,
+   "DICPY": {
+    "px": 31.5,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BPA7Y": {
+    "px": 101.0,
     "origen": "cierre",
     "operaciones": 0
    },
@@ -3133,113 +2618,48 @@
     "origen": "cierre",
     "operaciones": 0
    },
-   "TVE8D": {
-    "px": 90.1,
-    "origen": "cierre",
-    "operaciones": 1
-   },
-   "TY30D": {
-    "px": 0.06,
-    "origen": "cierre",
-    "operaciones": 1
-   },
-   "NDT5D": {
-    "px": 54.91,
-    "origen": "cierre",
-    "operaciones": 4
-   },
-   "TXS8D": {
-    "px": 0.06,
-    "origen": "cierre",
-    "operaciones": 1
-   },
-   "AL41D": {
-    "px": 58.76,
-    "origen": "cierre",
-    "operaciones": 266
-   },
-   "PAY0D": {
-    "px": 28.9235,
+   "TXS8Y": {
+    "px": 0.061,
     "origen": "cierre",
     "operaciones": 0
    },
-   "TA7Y": {
-    "px": 0.085,
+   "TZX7D": {
+    "px": 0.252,
     "origen": "cierre",
-    "operaciones": 3
+    "operaciones": 2
    },
-   "TML7D": {
-    "px": 0.069,
+   "AO29D": {
+    "px": 72.75,
     "origen": "cierre",
-    "operaciones": 1
-   },
-   "TVPAD": {
-    "px": 2.36,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "NDT1D": {
-    "px": 28.8733,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TMG7D": {
-    "px": 0.074,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TVPYY": {
-    "px": 0.547,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TXY7Y": {
-    "px": 0.077,
-    "origen": "cierre",
-    "operaciones": 1
-   },
-   "DICPY": {
-    "px": 31.5,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TXM8D": {
-    "px": 0.063,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "SJO5D": {
-    "px": 93.5,
-    "origen": "cierre",
-    "operaciones": 1
+    "operaciones": 466
    },
    "DCO24": {
     "px": 4.119,
     "origen": "cierre",
     "operaciones": 0
    },
-   "TMG8Y": {
-    "px": 0.065,
+   "TMG7Y": {
+    "px": 0.074,
     "origen": "cierre",
     "operaciones": 0
    },
-   "TTD6Y": {
-    "px": 0.109,
+   "TML7Y": {
+    "px": 0.068,
     "origen": "cierre",
-    "operaciones": 0
+    "operaciones": 4
    },
-   "TXA7D": {
-    "px": 0.076,
+   "TA7Y": {
+    "px": 0.085,
     "origen": "cierre",
-    "operaciones": 0
+    "operaciones": 3
    },
-   "AL29D": {
-    "px": 51.31,
+   "AL41D": {
+    "px": 58.76,
     "origen": "cierre",
-    "operaciones": 326
+    "operaciones": 266
    },
-   "PU26D": {
-    "px": 22.8233,
+   "AO29Y": {
+    "px": 72.943,
     "origen": "cierre",
     "operaciones": 0
    },
@@ -3248,38 +2668,113 @@
     "origen": "cierre",
     "operaciones": 0
    },
-   "TVE8Y": {
-    "px": 90.492,
+   "AL30D": {
+    "px": 50.24,
     "origen": "cierre",
-    "operaciones": 1
+    "operaciones": 107160
+   },
+   "TZX8D": {
+    "px": 0.223,
+    "origen": "cierre",
+    "operaciones": 6
+   },
+   "TMG7D": {
+    "px": 0.074,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "AO28Y": {
+    "px": 79.5,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXM8D": {
+    "px": 0.063,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "DICPD": {
+    "px": 28.131,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TVPAY": {
+    "px": 10.504,
+    "origen": "cierre",
+    "operaciones": 0
    },
    "TXD6Y": {
     "px": 0.1941,
     "origen": "cierre",
     "operaciones": 6
    },
-   "GD41Y": {
-    "px": 62.34,
+   "TE7Y": {
+    "px": 0.089,
     "origen": "cierre",
     "operaciones": 0
    },
-   "EF25D": {
-    "px": 38.522,
+   "TXJ0Y": {
+    "px": 0.054,
     "origen": "cierre",
     "operaciones": 0
+   },
+   "TXM7D": {
+    "px": 0.146,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "TTD6Y": {
+    "px": 0.109,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "AL29D": {
+    "px": 51.31,
+    "origen": "cierre",
+    "operaciones": 326
    },
    "GD30Y": {
     "px": 50.389,
     "origen": "cierre",
     "operaciones": 0
    },
-   "BC28D": {
-    "px": 0.002,
+   "TE7D": {
+    "px": 0.095,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "TVPPY": {
+    "px": 0.6,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TZV8D": {
+    "px": 77.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TVPYY": {
+    "px": 0.547,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXD7Y": {
+    "px": 0.19,
     "origen": "cierre",
     "operaciones": 0
    },
    "TZX8Y": {
     "px": 0.2349936,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TMF8D": {
+    "px": 0.069,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TZX7Y": {
+    "px": 0.164,
     "origen": "cierre",
     "operaciones": 0
    },
@@ -3292,21 +2787,531 @@
     "px": 104.75,
     "origen": "cierre",
     "operaciones": 93
+   },
+   "TMG8Y": {
+    "px": 0.065,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TVD8Y": {
+    "px": 72.2,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BPA7D": {
+    "px": 103.4,
+    "origen": "cierre",
+    "operaciones": 7
+   },
+   "TXA7D": {
+    "px": 0.076,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXS7Y": {
+    "px": 0.0719964,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXY7Y": {
+    "px": 0.077,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "BPB7Y": {
+    "px": 105.5,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "BPA8D": {
+    "px": 83.52,
+    "origen": "cierre",
+    "operaciones": 4
+   },
+   "AL35D": {
+    "px": 62.29,
+    "origen": "cierre",
+    "operaciones": 603
+   },
+   "SJO5D": {
+    "px": 93.5,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "GD29D": {
+    "px": 52.15,
+    "origen": "cierre",
+    "operaciones": 254
+   },
+   "EM33D": {
+    "px": 101.8,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "GD38Y": {
+    "px": 74.9,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TU27D": {
+    "px": 14.9129,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "EF25D": {
+    "px": 38.522,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXD8Y": {
+    "px": 0.058,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BC28D": {
+    "px": 0.002,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "PM29D": {
+    "px": 37.6,
+    "origen": "cierre",
+    "operaciones": 3
+   },
+   "PU26D": {
+    "px": 22.8233,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "GD46Y": {
+    "px": 59.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TY30D": {
+    "px": 0.06,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "DIP0D": {
+    "px": 31.6,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXS7D": {
+    "px": 0.07,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "AE38D": {
+    "px": 65.27,
+    "origen": "cierre",
+    "operaciones": 996
+   },
+   "TVE8Y": {
+    "px": 90.492,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "CUAPY": {
+    "px": 28.2525,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "NDG4D": {
+    "px": 97.54,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TVPYD": {
+    "px": 7.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "PARPY": {
+    "px": 21.14,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "NDT5D": {
+    "px": 54.91,
+    "origen": "cierre",
+    "operaciones": 4
+   },
+   "PUA6D": {
+    "px": 110.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TVE8D": {
+    "px": 90.1,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "AO27Y": {
+    "px": 103.0,
+    "origen": "cierre",
+    "operaciones": 2
+   },
+   "TML7D": {
+    "px": 0.069,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "GD41D": {
+    "px": 62.47,
+    "origen": "cierre",
+    "operaciones": 440
+   },
+   "TXM9D": {
+    "px": 0.057,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "TXJ0D": {
+    "px": 0.052,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TVPAD": {
+    "px": 2.36,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "C27DD": {
+    "px": 84.5014,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TMF7Y": {
+    "px": 0.076,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TMF8Y": {
+    "px": 0.071,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BB7DD": {
+    "px": 65.89,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "GD46D": {
+    "px": 58.14,
+    "origen": "cierre",
+    "operaciones": 87
+   },
+   "TMG8D": {
+    "px": 0.065,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "TXD7D": {
+    "px": 0.178,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BPD7D": {
+    "px": 104.5,
+    "origen": "cierre",
+    "operaciones": 200
+   },
+   "TZV7D": {
+    "px": 96.45,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "AN29D": {
+    "px": 72.31,
+    "origen": "cierre",
+    "operaciones": 192
+   },
+   "PMA8Y": {
+    "px": 0.074,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TZV8Y": {
+    "px": 80.63,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "NDT1D": {
+    "px": 28.8733,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "AL30Y": {
+    "px": 50.2152381,
+    "origen": "cierre",
+    "operaciones": 13
+   },
+   "TXA7Y": {
+    "px": 0.08,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TX31D": {
+    "px": 0.857,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "GD41Y": {
+    "px": 62.34,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "JUS2D": {
+    "px": 0.01,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "T2D8D": {
+    "px": 0.056,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TJ7D": {
+    "px": 0.079,
+    "origen": "cierre",
+    "operaciones": 4
+   },
+   "TU27Y": {
+    "px": 56.04,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "GD29Y": {
+    "px": 55.792,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXD8D": {
+    "px": 0.056,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "PARPD": {
+    "px": 19.34,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "GD35Y": {
+    "px": 65.876,
+    "origen": "cierre",
+    "operaciones": 2
+   },
+   "CO35D": {
+    "px": 90.03,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TVPPD": {
+    "px": 0.01,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BPB8D": {
+    "px": 81.0,
+    "origen": "cierre",
+    "operaciones": 46
+   },
+   "T2D8Y": {
+    "px": 0.055,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TX31Y": {
+    "px": 0.873,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXJ9Y": {
+    "px": 0.055,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "AO28D": {
+    "px": 79.8,
+    "origen": "cierre",
+    "operaciones": 793
+   },
+   "TTD6D": {
+    "px": 0.109,
+    "origen": "cierre",
+    "operaciones": 8
+   },
+   "AL35Y": {
+    "px": 64.907,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TY7D": {
+    "px": 0.08,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXM7Y": {
+    "px": 0.143,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TX28Y": {
+    "px": 0.862,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "AO27D": {
+    "px": 102.7,
+    "origen": "cierre",
+    "operaciones": 589
+   },
+   "GD38D": {
+    "px": 70.94,
+    "origen": "cierre",
+    "operaciones": 333
+   },
+   "PM29Y": {
+    "px": 51.282,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BA7DD": {
+    "px": 61.52,
+    "origen": "cierre",
+    "operaciones": 34
+   },
+   "BB7DY": {
+    "px": 59.3,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BC7DD": {
+    "px": 68.6655,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXM8Y": {
+    "px": 0.064,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXD9Y": {
+    "px": 0.056,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "CO32D": {
+    "px": 104.3,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXS8D": {
+    "px": 0.06,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "BPB7D": {
+    "px": 104.15,
+    "origen": "cierre",
+    "operaciones": 63
+   },
+   "TXJ9D": {
+    "px": 0.057,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "C27DY": {
+    "px": 70.368,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXM9Y": {
+    "px": 0.056,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BC36D": {
+    "px": 97.08,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TX28D": {
+    "px": 0.851,
+    "origen": "cierre",
+    "operaciones": 3
+   },
+   "TXJ8D": {
+    "px": 0.063,
+    "origen": "cierre",
+    "operaciones": 2
+   },
+   "CO35Y": {
+    "px": 100.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BPD7Y": {
+    "px": 105.5,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "GD35D": {
+    "px": 66.1,
+    "origen": "cierre",
+    "operaciones": 873
+   },
+   "TXD6D": {
+    "px": 0.196,
+    "origen": "cierre",
+    "operaciones": 4
+   },
+   "TA7D": {
+    "px": 0.085,
+    "origen": "cierre",
+    "operaciones": 2
+   },
+   "S24DD": {
+    "px": 28.1149,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "AE38Y": {
+    "px": 65.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BC28Y": {
+    "px": 0.633,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "CUAPD": {
+    "px": 22.6,
+    "origen": "cierre",
+    "operaciones": 0
    }
   },
   "T1": {
+   "T2D8Y": {
+    "px": 0.055,
+    "origen": "cierre",
+    "operaciones": 0
+   },
    "TVPYD": {
     "px": 3.91,
     "origen": "cierre",
     "operaciones": 1
    },
-   "TXJ8D": {
-    "px": 0.063,
+   "TE7Y": {
+    "px": 0.093,
     "origen": "cierre",
-    "operaciones": 1
+    "operaciones": 0
    },
-   "TXY7D": {
-    "px": 0.081,
+   "BPC7Y": {
+    "px": 102.85,
     "origen": "cierre",
     "operaciones": 0
    },
@@ -3315,28 +3320,18 @@
     "origen": "cierre",
     "operaciones": 0
    },
-   "TVE8Y": {
-    "px": 90.493,
-    "origen": "cierre",
-    "operaciones": 1
-   },
-   "TTD6Y": {
-    "px": 0.11,
+   "AL41Y": {
+    "px": 60.842,
     "origen": "cierre",
     "operaciones": 0
    },
-   "CO32D": {
-    "px": 103.0,
+   "AL29D": {
+    "px": 51.02,
     "origen": "cierre",
-    "operaciones": 1
+    "operaciones": 909
    },
-   "TMG8Y": {
-    "px": 0.066,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "T2D8Y": {
-    "px": 0.055,
+   "BB7DY": {
+    "px": 66.934,
     "origen": "cierre",
     "operaciones": 0
    },
@@ -3345,8 +3340,63 @@
     "origen": "cierre",
     "operaciones": 0
    },
+   "TVY0D": {
+    "px": 2.9,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TVPED": {
+    "px": 15.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "PAY0D": {
+    "px": 69.5418,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "EF25D": {
+    "px": 38.197,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BC28D": {
+    "px": 0.0609,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TZV8D": {
+    "px": 77.82,
+    "origen": "cierre",
+    "operaciones": 0
+   },
    "TX28Y": {
     "px": 0.711,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TML7D": {
+    "px": 0.068,
+    "origen": "cierre",
+    "operaciones": 2
+   },
+   "TXM7Y": {
+    "px": 0.143,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "S24DD": {
+    "px": 26.195,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "GD35Y": {
+    "px": 66.0,
+    "origen": "cierre",
+    "operaciones": 4
+   },
+   "C27DD": {
+    "px": 90.2635,
     "origen": "cierre",
     "operaciones": 0
    },
@@ -3354,6 +3404,11 @@
     "px": 83.53,
     "origen": "cierre",
     "operaciones": 14
+   },
+   "GD38Y": {
+    "px": 74.9,
+    "origen": "cierre",
+    "operaciones": 0
    },
    "AO28Y": {
     "px": 79.927,
@@ -3365,13 +3420,238 @@
     "origen": "cierre",
     "operaciones": 0
    },
+   "TXD9D": {
+    "px": 0.054,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "TXD6Y": {
+    "px": 0.194,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TZX7D": {
+    "px": 0.258,
+    "origen": "cierre",
+    "operaciones": 6
+   },
+   "PARPY": {
+    "px": 19.011,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TVD8D": {
+    "px": 74.45,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "AN29Y": {
+    "px": 76.463,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXD6D": {
+    "px": 0.195,
+    "origen": "cierre",
+    "operaciones": 9
+   },
+   "TXJ0Y": {
+    "px": 0.052,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXJ0D": {
+    "px": 0.052,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXS8Y": {
+    "px": 0.071,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "AL29Y": {
+    "px": 53.2,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "AN29D": {
+    "px": 72.36,
+    "origen": "cierre",
+    "operaciones": 726
+   },
+   "PUA6D": {
+    "px": 106.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "EM33D": {
+    "px": 101.5,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TY7Y": {
+    "px": 0.081,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TVPAD": {
+    "px": 1.294,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXS7Y": {
+    "px": 0.072,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "PM29D": {
+    "px": 38.7,
+    "origen": "cierre",
+    "operaciones": 18
+   },
+   "AO27Y": {
+    "px": 102.492,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "BPA7D": {
+    "px": 103.35,
+    "origen": "cierre",
+    "operaciones": 34
+   },
+   "JUS2D": {
+    "px": 0.01,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TVPYY": {
+    "px": 0.52,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BB7ED": {
+    "px": 50.0,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TML7Y": {
+    "px": 0.066,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "CUAPY": {
+    "px": 22.007,
+    "origen": "cierre",
+    "operaciones": 0
+   },
    "PU26D": {
     "px": 23.1006,
     "origen": "cierre",
     "operaciones": 0
    },
-   "PARPY": {
-    "px": 19.011,
+   "TJ7D": {
+    "px": 0.08,
+    "origen": "cierre",
+    "operaciones": 6
+   },
+   "TZX8D": {
+    "px": 0.222,
+    "origen": "cierre",
+    "operaciones": 3
+   },
+   "T2D8D": {
+    "px": 0.056,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BPD7D": {
+    "px": 104.7,
+    "origen": "cierre",
+    "operaciones": 718
+   },
+   "GD30Y": {
+    "px": 51.337,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "GD46D": {
+    "px": 58.6,
+    "origen": "cierre",
+    "operaciones": 171
+   },
+   "TA7Y": {
+    "px": 0.09,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TMG8D": {
+    "px": 0.065,
+    "origen": "cierre",
+    "operaciones": 2
+   },
+   "PMA8Y": {
+    "px": 0.071,
+    "origen": "cierre",
+    "operaciones": 2
+   },
+   "BPA7Y": {
+    "px": 100.401,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "AO29Y": {
+    "px": 72.943,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TMG7D": {
+    "px": 0.076,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "NDT5D": {
+    "px": 55.49,
+    "origen": "cierre",
+    "operaciones": 52
+   },
+   "TVE8Y": {
+    "px": 90.493,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "TTD6Y": {
+    "px": 0.11,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "GE38Y": {
+    "px": 73.9,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXM8D": {
+    "px": 0.063,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "C24DD": {
+    "px": 0.01,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TMF7Y": {
+    "px": 0.078,
+    "origen": "cierre",
+    "operaciones": 2
+   },
+   "NDT5Y": {
+    "px": 55.555,
+    "origen": "cierre",
+    "operaciones": 4
+   },
+   "TMG8Y": {
+    "px": 0.066,
     "origen": "cierre",
     "operaciones": 0
    },
@@ -3380,13 +3660,18 @@
     "origen": "cierre",
     "operaciones": 0
    },
-   "TXD9Y": {
-    "px": 0.058,
+   "BA7ED": {
+    "px": 40.0,
     "origen": "cierre",
-    "operaciones": 0
+    "operaciones": 1
    },
-   "PM29Y": {
-    "px": 50.0,
+   "AL30Y": {
+    "px": 49.8801537,
+    "origen": "cierre",
+    "operaciones": 12
+   },
+   "TXY7D": {
+    "px": 0.081,
     "origen": "cierre",
     "operaciones": 0
    },
@@ -3395,13 +3680,43 @@
     "origen": "cierre",
     "operaciones": 24
    },
-   "BC36D": {
-    "px": 99.83,
+   "TX31D": {
+    "px": 0.873,
     "origen": "cierre",
-    "operaciones": 1
+    "operaciones": 2
    },
-   "TMF8D": {
-    "px": 0.069,
+   "TY30Y": {
+    "px": 0.073,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BB7DD": {
+    "px": 65.0,
+    "origen": "cierre",
+    "operaciones": 9
+   },
+   "AL41D": {
+    "px": 58.77,
+    "origen": "cierre",
+    "operaciones": 707
+   },
+   "AO28D": {
+    "px": 79.85,
+    "origen": "cierre",
+    "operaciones": 3392
+   },
+   "TVPPD": {
+    "px": 0.005,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "AL35D": {
+    "px": 62.5,
+    "origen": "cierre",
+    "operaciones": 1618
+   },
+   "TXJ8Y": {
+    "px": 0.063,
     "origen": "cierre",
     "operaciones": 0
    },
@@ -3410,8 +3725,48 @@
     "origen": "cierre",
     "operaciones": 2863
    },
-   "GE29D": {
-    "px": 0.01,
+   "BC7DD": {
+    "px": 60.45,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "AO27D": {
+    "px": 102.55,
+    "origen": "cierre",
+    "operaciones": 3544
+   },
+   "TXM8Y": {
+    "px": 0.062,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "CO35D": {
+    "px": 91.25,
+    "origen": "cierre",
+    "operaciones": 23
+   },
+   "DCO24": {
+    "px": 4.0049,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "C27DY": {
+    "px": 66.05,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TXS8D": {
+    "px": 0.06,
+    "origen": "cierre",
+    "operaciones": 7
+   },
+   "DICPY": {
+    "px": 32.207,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BPB8Y": {
+    "px": 85.553,
     "origen": "cierre",
     "operaciones": 0
    },
@@ -3420,28 +3775,33 @@
     "origen": "cierre",
     "operaciones": 1
    },
-   "AO28D": {
-    "px": 79.85,
-    "origen": "cierre",
-    "operaciones": 3392
-   },
-   "BB7DY": {
-    "px": 66.934,
+   "SJO5Y": {
+    "px": 100.0,
     "origen": "cierre",
     "operaciones": 0
    },
-   "TY30D": {
-    "px": 0.061,
+   "GD35D": {
+    "px": 66.05,
     "origen": "cierre",
-    "operaciones": 8
+    "operaciones": 2483
    },
-   "TY7D": {
-    "px": 0.08,
+   "BPB8D": {
+    "px": 79.25,
+    "origen": "cierre",
+    "operaciones": 634
+   },
+   "TZX8Y": {
+    "px": 0.235,
     "origen": "cierre",
     "operaciones": 0
    },
-   "TVY0D": {
-    "px": 2.9,
+   "TXJ8D": {
+    "px": 0.063,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "GD46Y": {
+    "px": 61.573,
     "origen": "cierre",
     "operaciones": 0
    },
@@ -3450,135 +3810,25 @@
     "origen": "cierre",
     "operaciones": 1
    },
-   "AL41D": {
-    "px": 58.77,
+   "GD38D": {
+    "px": 70.95,
     "origen": "cierre",
-    "operaciones": 707
-   },
-   "TVPPD": {
-    "px": 0.005,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "BA7DY": {
-    "px": 68.503,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TXM7D": {
-    "px": 0.146,
-    "origen": "cierre",
-    "operaciones": 6
-   },
-   "AE38D": {
-    "px": 65.2,
-    "origen": "cierre",
-    "operaciones": 2485
-   },
-   "NDT5D": {
-    "px": 55.49,
-    "origen": "cierre",
-    "operaciones": 52
-   },
-   "AL35D": {
-    "px": 62.5,
-    "origen": "cierre",
-    "operaciones": 1618
-   },
-   "AN29D": {
-    "px": 72.36,
-    "origen": "cierre",
-    "operaciones": 726
-   },
-   "TMF7Y": {
-    "px": 0.078,
-    "origen": "cierre",
-    "operaciones": 2
-   },
-   "AO27D": {
-    "px": 102.55,
-    "origen": "cierre",
-    "operaciones": 3544
-   },
-   "TVE8D": {
-    "px": 90.0,
-    "origen": "cierre",
-    "operaciones": 21
-   },
-   "TML7D": {
-    "px": 0.068,
-    "origen": "cierre",
-    "operaciones": 2
-   },
-   "BA7ED": {
-    "px": 40.0,
-    "origen": "cierre",
-    "operaciones": 1
-   },
-   "BPA8Y": {
-    "px": 91.514,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "BPB7Y": {
-    "px": 98.7,
-    "origen": "cierre",
-    "operaciones": 7
-   },
-   "GD35Y": {
-    "px": 66.0,
-    "origen": "cierre",
-    "operaciones": 4
-   },
-   "AL30D": {
-    "px": 50.19,
-    "origen": "cierre",
-    "operaciones": 53889
-   },
-   "BB7DD": {
-    "px": 65.0,
-    "origen": "cierre",
-    "operaciones": 9
-   },
-   "TMF7D": {
-    "px": 0.077,
-    "origen": "cierre",
-    "operaciones": 3
-   },
-   "PAY0D": {
-    "px": 69.5418,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "S24DD": {
-    "px": 26.195,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "GD38Y": {
-    "px": 74.9,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TZX8Y": {
-    "px": 0.235,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "NDG4D": {
-    "px": 97.3,
-    "origen": "cierre",
-    "operaciones": 15
+    "operaciones": 886
    },
    "BPD7Y": {
     "px": 105.5,
     "origen": "cierre",
     "operaciones": 0
    },
-   "AL35Y": {
-    "px": 64.909,
+   "CO32D": {
+    "px": 103.0,
     "origen": "cierre",
-    "operaciones": 0
+    "operaciones": 1
+   },
+   "GD29D": {
+    "px": 51.83,
+    "origen": "cierre",
+    "operaciones": 775
    },
    "TU27D": {
     "px": 30.8674,
@@ -3590,343 +3840,28 @@
     "origen": "cierre",
     "operaciones": 5
    },
-   "TVD8Y": {
-    "px": 72.4,
+   "GE41D": {
+    "px": 72.59,
     "origen": "cierre",
     "operaciones": 0
    },
-   "JUS2D": {
-    "px": 0.01,
+   "BA7DY": {
+    "px": 68.503,
     "origen": "cierre",
     "operaciones": 0
-   },
-   "NDT1D": {
-    "px": 28.575,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "GD41D": {
-    "px": 62.4,
-    "origen": "cierre",
-    "operaciones": 1200
-   },
-   "NDT5Y": {
-    "px": 55.555,
-    "origen": "cierre",
-    "operaciones": 4
-   },
-   "TZX7D": {
-    "px": 0.258,
-    "origen": "cierre",
-    "operaciones": 6
-   },
-   "BA7DD": {
-    "px": 62.3,
-    "origen": "cierre",
-    "operaciones": 99
-   },
-   "BPB8D": {
-    "px": 79.25,
-    "origen": "cierre",
-    "operaciones": 634
-   },
-   "C27DY": {
-    "px": 66.05,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "SJO5Y": {
-    "px": 100.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "GD29D": {
-    "px": 51.83,
-    "origen": "cierre",
-    "operaciones": 775
    },
    "TXA7Y": {
     "px": 0.08,
     "origen": "cierre",
     "operaciones": 0
    },
-   "TVD8D": {
-    "px": 74.45,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TA7D": {
-    "px": 0.086,
-    "origen": "cierre",
-    "operaciones": 3
-   },
-   "TE7D": {
-    "px": 0.094,
-    "origen": "cierre",
-    "operaciones": 4
-   },
-   "TE7Y": {
-    "px": 0.093,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "CUAPD": {
-    "px": 23.59,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TXJ0Y": {
-    "px": 0.052,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "CUAPY": {
-    "px": 22.007,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "GE41D": {
-    "px": 72.59,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "AL29Y": {
-    "px": 53.2,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "AL30Y": {
-    "px": 49.8801537,
-    "origen": "cierre",
-    "operaciones": 12
-   },
-   "TZX8D": {
-    "px": 0.222,
-    "origen": "cierre",
-    "operaciones": 3
-   },
-   "TXD6D": {
-    "px": 0.195,
-    "origen": "cierre",
-    "operaciones": 9
-   },
-   "TX31Y": {
-    "px": 0.9,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TVPAD": {
-    "px": 1.294,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TY30Y": {
-    "px": 0.073,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "AO27Y": {
-    "px": 102.492,
-    "origen": "cierre",
-    "operaciones": 1
-   },
-   "TMG8D": {
-    "px": 0.065,
-    "origen": "cierre",
-    "operaciones": 2
-   },
-   "CO35Y": {
-    "px": 102.976,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TVPYY": {
-    "px": 0.52,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TXS8Y": {
-    "px": 0.071,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "EF25D": {
-    "px": 38.197,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TJ7D": {
-    "px": 0.08,
-    "origen": "cierre",
-    "operaciones": 6
-   },
-   "BPC7Y": {
-    "px": 102.85,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TA7Y": {
-    "px": 0.09,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TMG7D": {
-    "px": 0.076,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TXD7D": {
-    "px": 0.178,
-    "origen": "cierre",
-    "operaciones": 1
-   },
-   "TXS7Y": {
-    "px": 0.072,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "GE38Y": {
-    "px": 73.9,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TXM7Y": {
-    "px": 0.143,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "BPA7D": {
-    "px": 103.35,
-    "origen": "cierre",
-    "operaciones": 34
-   },
-   "AO29D": {
-    "px": 72.7,
-    "origen": "cierre",
-    "operaciones": 1438
-   },
-   "DCO24": {
-    "px": 4.0049,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "GD46D": {
-    "px": 58.6,
-    "origen": "cierre",
-    "operaciones": 171
-   },
-   "AO29Y": {
-    "px": 72.943,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "AL29D": {
-    "px": 51.02,
-    "origen": "cierre",
-    "operaciones": 909
-   },
-   "DICPY": {
-    "px": 32.207,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "T2D8D": {
-    "px": 0.056,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "BPB7D": {
-    "px": 103.9,
-    "origen": "cierre",
-    "operaciones": 460
-   },
-   "C24DD": {
-    "px": 0.01,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "BPC7D": {
-    "px": 104.7,
-    "origen": "cierre",
-    "operaciones": 619
-   },
-   "BC28Y": {
-    "px": 0.625,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "GD29Y": {
-    "px": 55.792,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TX28D": {
-    "px": 0.855,
-    "origen": "cierre",
-    "operaciones": 9
-   },
-   "TX31D": {
-    "px": 0.873,
-    "origen": "cierre",
-    "operaciones": 2
-   },
-   "GD46Y": {
-    "px": 61.573,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TXD8D": {
-    "px": 0.056,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TML7Y": {
-    "px": 0.066,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TTD6D": {
-    "px": 0.108,
-    "origen": "cierre",
-    "operaciones": 6
-   },
-   "BC28D": {
-    "px": 0.0609,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "PMA8Y": {
-    "px": 0.071,
-    "origen": "cierre",
-    "operaciones": 2
-   },
-   "TXO7D": {
-    "px": 0.066,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "PUA6D": {
-    "px": 106.0,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TZV8D": {
-    "px": 77.82,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "GD38D": {
-    "px": 70.95,
-    "origen": "cierre",
-    "operaciones": 886
-   },
    "TXA7D": {
     "px": 0.081,
     "origen": "cierre",
     "operaciones": 1
    },
-   "C27DD": {
-    "px": 90.2635,
+   "TXD9Y": {
+    "px": 0.058,
     "origen": "cierre",
     "operaciones": 0
    },
@@ -3935,128 +3870,193 @@
     "origen": "cierre",
     "operaciones": 3
    },
-   "AL41Y": {
-    "px": 60.842,
+   "TVD8Y": {
+    "px": 72.4,
     "origen": "cierre",
     "operaciones": 0
    },
-   "TXD6Y": {
-    "px": 0.194,
+   "TA7D": {
+    "px": 0.086,
+    "origen": "cierre",
+    "operaciones": 3
+   },
+   "PM29Y": {
+    "px": 50.0,
     "origen": "cierre",
     "operaciones": 0
    },
-   "PM29D": {
-    "px": 38.7,
+   "TX31Y": {
+    "px": 0.9,
     "origen": "cierre",
-    "operaciones": 18
+    "operaciones": 0
+   },
+   "BC36D": {
+    "px": 99.83,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "TE7D": {
+    "px": 0.094,
+    "origen": "cierre",
+    "operaciones": 4
+   },
+   "NDT1D": {
+    "px": 28.575,
+    "origen": "cierre",
+    "operaciones": 0
    },
    "TXJ9D": {
     "px": 0.058,
     "origen": "cierre",
     "operaciones": 1
    },
+   "TY7D": {
+    "px": 0.08,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "TMF8D": {
+    "px": 0.069,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "AE38D": {
+    "px": 65.2,
+    "origen": "cierre",
+    "operaciones": 2485
+   },
    "TXD8Y": {
     "px": 0.061,
     "origen": "cierre",
     "operaciones": 0
+   },
+   "TVE8D": {
+    "px": 90.0,
+    "origen": "cierre",
+    "operaciones": 21
+   },
+   "BA7DD": {
+    "px": 62.3,
+    "origen": "cierre",
+    "operaciones": 99
    },
    "TXD7Y": {
     "px": 0.176,
     "origen": "cierre",
     "operaciones": 0
    },
-   "BB7ED": {
-    "px": 50.0,
+   "TXM7D": {
+    "px": 0.146,
+    "origen": "cierre",
+    "operaciones": 6
+   },
+   "GE29D": {
+    "px": 0.01,
     "origen": "cierre",
     "operaciones": 0
+   },
+   "CO35Y": {
+    "px": 102.976,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "BPB7D": {
+    "px": 103.9,
+    "origen": "cierre",
+    "operaciones": 460
+   },
+   "BPB7Y": {
+    "px": 98.7,
+    "origen": "cierre",
+    "operaciones": 7
+   },
+   "TXD7D": {
+    "px": 0.178,
+    "origen": "cierre",
+    "operaciones": 1
+   },
+   "BC28Y": {
+    "px": 0.625,
+    "origen": "cierre",
+    "operaciones": 0
+   },
+   "AO29D": {
+    "px": 72.7,
+    "origen": "cierre",
+    "operaciones": 1438
    },
    "AE38Y": {
     "px": 64.541,
     "origen": "cierre",
     "operaciones": 0
    },
-   "TXJ8Y": {
-    "px": 0.063,
+   "GD29Y": {
+    "px": 55.792,
     "origen": "cierre",
     "operaciones": 0
    },
-   "AN29Y": {
-    "px": 76.463,
+   "BPA8Y": {
+    "px": 91.514,
     "origen": "cierre",
     "operaciones": 0
    },
-   "CO35D": {
-    "px": 91.25,
+   "TX28D": {
+    "px": 0.855,
     "origen": "cierre",
-    "operaciones": 23
+    "operaciones": 9
    },
-   "BPD7D": {
+   "BPC7D": {
     "px": 104.7,
     "origen": "cierre",
-    "operaciones": 718
+    "operaciones": 619
    },
-   "TVPED": {
-    "px": 15.0,
+   "AL30D": {
+    "px": 50.19,
+    "origen": "cierre",
+    "operaciones": 53889
+   },
+   "TY30D": {
+    "px": 0.061,
+    "origen": "cierre",
+    "operaciones": 8
+   },
+   "NDG4D": {
+    "px": 97.3,
+    "origen": "cierre",
+    "operaciones": 15
+   },
+   "TXD8D": {
+    "px": 0.056,
     "origen": "cierre",
     "operaciones": 0
    },
-   "BPB8Y": {
-    "px": 85.553,
+   "CUAPD": {
+    "px": 23.59,
     "origen": "cierre",
     "operaciones": 0
    },
-   "TXD9D": {
-    "px": 0.054,
-    "origen": "cierre",
-    "operaciones": 1
-   },
-   "TY7Y": {
-    "px": 0.081,
+   "AL35Y": {
+    "px": 64.909,
     "origen": "cierre",
     "operaciones": 0
    },
-   "BC7DD": {
-    "px": 60.45,
+   "TMF7D": {
+    "px": 0.077,
     "origen": "cierre",
-    "operaciones": 0
+    "operaciones": 3
    },
-   "TXM8Y": {
-    "px": 0.062,
+   "TTD6D": {
+    "px": 0.108,
     "origen": "cierre",
-    "operaciones": 0
+    "operaciones": 6
    },
-   "TXM8D": {
-    "px": 0.063,
+   "GD41D": {
+    "px": 62.4,
     "origen": "cierre",
-    "operaciones": 0
+    "operaciones": 1200
    },
-   "TXS8D": {
-    "px": 0.06,
-    "origen": "cierre",
-    "operaciones": 7
-   },
-   "GD30Y": {
-    "px": 51.337,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "GD35D": {
-    "px": 66.05,
-    "origen": "cierre",
-    "operaciones": 2483
-   },
-   "BPA7Y": {
-    "px": 100.401,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "TXJ0D": {
-    "px": 0.052,
-    "origen": "cierre",
-    "operaciones": 0
-   },
-   "EM33D": {
-    "px": 101.5,
+   "TXO7D": {
+    "px": 0.066,
     "origen": "cierre",
     "operaciones": 0
    }
